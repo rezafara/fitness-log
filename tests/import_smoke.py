@@ -36,7 +36,7 @@ def run_site(docs,simulated,chromium):
             if simulated:
                 check('Imported program survives storage reopen',page.evaluate('async()=>{const s=new PersistentSessions();await s.init();return s.programs.has("renderer_fixture@1.0.0")&&s.drafts.size===1}'))
             else:
-                page.reload();page.wait_for_function("document.querySelector('#program option').length===2");page.locator('#program').select_option(label='Renderer test — not a training recommendation · v1.0.0 · local');page.locator('[data-workout="mixed_test"]').click();check('Native reload restores imported program and draft',page.locator('.set-button.done').count()==1)
+                page.reload();page.wait_for_function("document.querySelectorAll('#program option').length===2");page.locator('#program').select_option(label='Renderer test — not a training recommendation · v1.0.0 · local');page.locator('[data-workout="mixed_test"]').click();check('Native reload restores imported program and draft',page.locator('.set-button.done').count()==1)
             upload(bundle);check('Same import is idempotent',page.locator('#program option').count()==2)
             conflict=copy.deepcopy(bundle);conflict['program']['name']='Different name';upload(conflict,True);check('Conflicting local program version rejected')
             conflict=copy.deepcopy(original);conflict['program']['name']='Conflicting published';upload(conflict,True);check('Conflicting published version rejected')
