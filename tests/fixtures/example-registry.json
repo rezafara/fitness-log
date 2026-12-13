@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "kind": "program_registry",
+  "programs": [
+    {
+      "program_ref": {
+        "id": "hybrid_schema_demo",
+        "version": "1.0.0"
+      },
+      "name": "Hybrid training — schema demonstration only",
+      "bundle_path": "programs/hybrid_schema_demo-1.0.0.json"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+Form renderer v1 / Form 02 — release checks
+Chromium: simulated fetch harness (direct navigation blocked by runtime policy).
+PASS Registry and real six-template program loaded
+PASS Mobile viewport has no horizontal overflow
+PASS Day A generated all 14 exercises
+PASS Quick completion toggles
+PASS Set form records reps without resetting completion
+PASS Embedded illustration loads and tutorial links rendered
+PASS Rest timer starts
+PASS Pause and resume
+PASS Timer dismissed
+PASS Day B all exercises
+PASS One side does not complete a pair
+PASS Both sides complete pair
+PASS Isometric form
+PASS Strength metrics
+PASS Explicit replacement and actual weight basis
+PASS Substitute name rendered
+PASS Export passes Python structural and semantic session validation
+PASS Actual RDL measurements preserved
+PASS Unattempted sets not fabricated
+PASS Cardio fields from schema
+PASS Cardio replacement
+PASS Endurance template
+PASS Mobility template
+PASS In-memory draft survives workout changes
+PASS Unfamiliar second program loaded
+PASS Circuit rounds render in order
+PASS No rest after last circuit entry
+PASS Distance target form
+PASS Attempt target form
+PASS Open activity does not invent metrics
+PASS Week-specific schedule switches to rest
+PASS In-memory draft survives switching plans
+PASS No uncaught JavaScript errors
+33 UI checks passed (simulated fetch).
+
+Python compiler regression:
+test_all_six_example_kinds (test_form.Tests.test_all_six_example_kinds) ... ok
+test_bad_base64 (test_form.Tests.test_bad_base64) ... ok
+test_bad_circuit (test_form.Tests.test_bad_circuit) ... ok
+test_bad_range (test_form.Tests.test_bad_range) ... ok
+test_bad_workout_reference (test_form.Tests.test_bad_workout_reference) ... ok
+test_band_kg (test_form.Tests.test_band_kg) ... ok
+test_build_versioning (test_form.Tests.test_build_versioning) ... ok
+test_dependency_cycle (test_form.Tests.test_dependency_cycle) ... ok
+test_determinism (test_form.Tests.test_determinism) ... ok
+test_disjoint_weeks (test_form.Tests.test_disjoint_weeks) ... ok
+test_duplicate_entry (test_form.Tests.test_duplicate_entry) ... ok
+test_duplicate_slot (test_form.Tests.test_duplicate_slot) ... ok
+test_extra_dependency (test_form.Tests.test_extra_dependency) ... ok
+test_invalid_sets (test_form.Tests.test_invalid_sets) ... ok
+test_mime_mismatch (test_form.Tests.test_mime_mismatch) ... ok
+test_missing_asset (test_form.Tests.test_missing_asset) ... ok
+test_missing_reference (test_form.Tests.test_missing_reference) ... ok
+test_missing_transitive_reference (test_form.Tests.test_missing_transitive_reference) ... ok
+test_overlap (test_form.Tests.test_overlap) ... ok
+test_reference_regression (test_form.Tests.test_reference_regression) ... ok
+test_session_bad_date (test_form.Tests.test_session_bad_date) ... ok
+test_session_bad_end (test_form.Tests.test_session_bad_end) ... ok
+test_session_bad_round (test_form.Tests.test_session_bad_round) ... ok
+test_session_bad_side (test_form.Tests.test_session_bad_side) ... ok
+test_session_bad_timezone (test_form.Tests.test_session_bad_timezone) ... ok
+test_session_duplicate_set (test_form.Tests.test_session_duplicate_set) ... ok
+test_session_exceeds_target_allowed (test_form.Tests.test_session_exceeds_target_allowed) ... ok
+test_session_missing_metrics_allowed (test_form.Tests.test_session_missing_metrics_allowed) ... ok
+test_strict_input (test_form.Tests.test_strict_input) ... ok
+test_symlink (test_form.Tests.test_symlink) ... ok
+test_unknown_field (test_form.Tests.test_unknown_field) ... ok
+test_unsafe_path (test_form.Tests.test_unsafe_path) ... ok
+test_unsafe_video (test_form.Tests.test_unsafe_video) ... ok
+test_valid_circuit (test_form.Tests.test_valid_circuit) ... ok
+test_week_out_of_range (test_form.Tests.test_week_out_of_range) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 6.400s
+
+OK
+
+Node syntax checks: model.js and app.js passed.
+Rebuild docs/data and compare with previous data: identical registry and portable JSON bytes.

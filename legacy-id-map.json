@@ -1,0 +1,138 @@
+{
+  "scap": {
+    "id": "scapular_pull_up",
+    "revision": 1
+  },
+  "pass": {
+    "id": "band_shoulder_pass_through",
+    "revision": 1
+  },
+  "hollow": {
+    "id": "hollow_hold",
+    "revision": 1
+  },
+  "pull": {
+    "id": "pull_up",
+    "revision": 1
+  },
+  "transition": {
+    "id": "feet_assisted_muscle_up_transition",
+    "revision": 1
+  },
+  "muscle": {
+    "id": "band_muscle_up",
+    "revision": 1
+  },
+  "skin": {
+    "id": "skin_the_cat",
+    "revision": 1
+  },
+  "back": {
+    "id": "tuck_back_lever",
+    "revision": 1
+  },
+  "dip": {
+    "id": "straight_bar_dip",
+    "revision": 1
+  },
+  "hangleg": {
+    "id": "hanging_leg_raise",
+    "revision": 1
+  },
+  "wheel": {
+    "id": "ab_wheel_rollout",
+    "revision": 1
+  },
+  "mlat": {
+    "id": "machine_lateral_raise",
+    "revision": 1
+  },
+  "curl": {
+    "id": "cable_biceps_curl",
+    "revision": 1
+  },
+  "external": {
+    "id": "cable_external_rotation",
+    "revision": 1
+  },
+  "high": {
+    "id": "explosive_high_pull_up",
+    "revision": 1
+  },
+  "front": {
+    "id": "tuck_front_lever",
+    "revision": 1
+  },
+  "frontraise": {
+    "id": "tuck_front_lever_raise",
+    "revision": 1
+  },
+  "chair": {
+    "id": "captains_chair_leg_raise",
+    "revision": 1
+  },
+  "chop": {
+    "id": "cable_woodchopper",
+    "revision": 1
+  },
+  "incline": {
+    "id": "incline_machine_chest_press",
+    "revision": 1
+  },
+  "pec": {
+    "id": "pec_deck_fly",
+    "revision": 1
+  },
+  "clat": {
+    "id": "cable_lateral_raise",
+    "revision": 1
+  },
+  "rear": {
+    "id": "reverse_pec_deck",
+    "revision": 1
+  },
+  "bike": {
+    "id": "stationary_cycling",
+    "revision": 1
+  },
+  "squatwarm": {
+    "id": "bodyweight_squat",
+    "revision": 1
+  },
+  "mobility": {
+    "id": "dynamic_hip_mobility",
+    "revision": 1
+  },
+  "hinge": {
+    "id": "bodyweight_hip_hinge",
+    "revision": 1
+  },
+  "rdl": {
+    "id": "romanian_deadlift",
+    "revision": 1
+  },
+  "hack": {
+    "id": "hack_squat",
+    "revision": 1
+  },
+  "thrust": {
+    "id": "machine_hip_thrust",
+    "revision": 1
+  },
+  "legcurl": {
+    "id": "seated_leg_curl",
+    "revision": 1
+  },
+  "legext": {
+    "id": "leg_extension",
+    "revision": 1
+  },
+  "calf": {
+    "id": "standing_calf_raise",
+    "revision": 1
+  },
+  "split": {
+    "id": "bulgarian_split_squat",
+    "revision": 1
+  }
+}

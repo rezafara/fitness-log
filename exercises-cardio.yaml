@@ -1,0 +1,169 @@
+schema_version: '1.0'
+kind: exercise_library
+exercises:
+- id: stationary_cycling
+  revision: 1
+  name: Stationary cycling
+  category: cardio
+  description: Low-impact indoor aerobic cycling.
+  equipment:
+  - stationary bike
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - calves
+    - hamstrings
+  technique:
+    cues:
+    - Adjust seat for a slight knee bend at the bottom.
+    - Pedal at an easy conversational effort.
+    - Use smooth, relaxed pedaling.
+    - Keep shoulders relaxed.
+    common_mistakes:
+    - Seat too low
+    - Excessive resistance during warm-up
+    precautions:
+    - Adjust seat and secure feet before pedaling.
+  media:
+    images:
+    - asset_id: stationary_cycling_diagram
+      alt: Stationary cycling — schematic position guide
+    videos:
+    - title: Inherited tutorial (not independently verified)
+      url: https://www.youtube.com/watch?v=NwwDBARCGgo
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=stationary+bike+setup+correct+seat+height+demonstration
+      link_type: search
+- id: easy_run
+  revision: 1
+  name: Easy aerobic running
+  category: cardio
+  description: Continuous conversational-effort running.
+  equipment:
+  - running shoes
+  - optional heart-rate monitor
+  muscles:
+    primary:
+    - quadriceps
+    - calves
+    - gluteals
+    secondary:
+    - hamstrings
+    - trunk stabilizers
+  technique:
+    cues:
+    - Start gently and settle into a sustainable rhythm.
+    - Keep shoulders relaxed and steps comfortable.
+    - Use the talk test rather than forcing pace.
+    common_mistakes:
+    - Chasing a fixed pace on hills
+    - Turning easy runs into races
+    precautions:
+    - Reduce speed or walk when needed; stop for unusual chest pain, dizziness or severe breathlessness.
+  media:
+    images:
+    - asset_id: easy_run_diagram
+      alt: Easy aerobic running — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=easy+running+form+relaxed+technique+conversational+pace+tutorial
+      link_type: search
+  alternatives:
+  - id: outdoor_cycling
+    revision: 1
+  - id: stationary_cycling
+    revision: 1
+  - id: easy_swimming
+    revision: 1
+- id: outdoor_cycling
+  revision: 1
+  name: Easy outdoor cycling
+  category: cardio
+  description: Continuous aerobic riding at comfortable effort.
+  equipment:
+  - bicycle
+  - helmet
+  - optional heart-rate monitor
+  muscles:
+    primary:
+    - quadriceps
+    - gluteals
+    secondary:
+    - calves
+    - hamstrings
+  technique:
+    cues:
+    - Check brakes and tire pressure.
+    - Choose a comfortable gear and smooth cadence.
+    - Keep hands and shoulders relaxed.
+    - Ease off on hills to stay conversational.
+    common_mistakes:
+    - Grinding heavy gears
+    - Ignoring traffic to chase heart rate
+    precautions:
+    - Wear helmet and prioritize road safety.
+  media:
+    images:
+    - asset_id: outdoor_cycling_diagram
+      alt: Easy outdoor cycling — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=GCN+cycling+cadence+bike+riding+technique+beginner
+      link_type: search
+- id: easy_swimming
+  revision: 1
+  name: Easy aerobic swimming
+  category: cardio
+  description: Comfortable aerobic pool swimming, with breaks as needed.
+  equipment:
+  - pool
+  - goggles
+  muscles:
+    primary:
+    - latissimus dorsi
+    - deltoids
+    secondary:
+    - triceps
+    - trunk
+    - hip muscles
+  technique:
+    cues:
+    - Exhale underwater and breathe regularly.
+    - Use a relaxed stroke and sustainable pace.
+    - Take short breaks as needed.
+    common_mistakes:
+    - Holding breath
+    - Pushing pace at the expense of technique
+    precautions:
+    - Use a supervised pool; avoid breath-hold drills and swimming alone.
+  media:
+    images:
+    - asset_id: easy_swimming_diagram
+      alt: Easy aerobic swimming — schematic position guide
+    videos:
+    - title: Global Triathlon Network — learn freestyle
+      url: https://www.youtube.com/watch?v=6_vXycbD2TM
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=freestyle+swimming+technique+beginner+Global+Triathlon+Network
+      link_type: search
+assets:
+- id: stationary_cycling_diagram
+  storage: file
+  path: assets/stationary_cycling.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: easy_run_diagram
+  storage: file
+  path: assets/easy_run.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: outdoor_cycling_diagram
+  storage: file
+  path: assets/outdoor_cycling.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: easy_swimming_diagram
+  storage: file
+  path: assets/easy_swimming.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing

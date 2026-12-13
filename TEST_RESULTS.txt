@@ -1,0 +1,40 @@
+test_all_six_example_kinds (test_form.Tests.test_all_six_example_kinds) ... ok
+test_bad_base64 (test_form.Tests.test_bad_base64) ... ok
+test_bad_circuit (test_form.Tests.test_bad_circuit) ... ok
+test_bad_range (test_form.Tests.test_bad_range) ... ok
+test_bad_workout_reference (test_form.Tests.test_bad_workout_reference) ... ok
+test_band_kg (test_form.Tests.test_band_kg) ... ok
+test_build_versioning (test_form.Tests.test_build_versioning) ... ok
+test_dependency_cycle (test_form.Tests.test_dependency_cycle) ... ok
+test_determinism (test_form.Tests.test_determinism) ... ok
+test_disjoint_weeks (test_form.Tests.test_disjoint_weeks) ... ok
+test_duplicate_entry (test_form.Tests.test_duplicate_entry) ... ok
+test_duplicate_slot (test_form.Tests.test_duplicate_slot) ... ok
+test_extra_dependency (test_form.Tests.test_extra_dependency) ... ok
+test_invalid_sets (test_form.Tests.test_invalid_sets) ... ok
+test_mime_mismatch (test_form.Tests.test_mime_mismatch) ... ok
+test_missing_asset (test_form.Tests.test_missing_asset) ... ok
+test_missing_reference (test_form.Tests.test_missing_reference) ... ok
+test_missing_transitive_reference (test_form.Tests.test_missing_transitive_reference) ... ok
+test_overlap (test_form.Tests.test_overlap) ... ok
+test_reference_regression (test_form.Tests.test_reference_regression) ... ok
+test_session_bad_date (test_form.Tests.test_session_bad_date) ... ok
+test_session_bad_end (test_form.Tests.test_session_bad_end) ... ok
+test_session_bad_round (test_form.Tests.test_session_bad_round) ... ok
+test_session_bad_side (test_form.Tests.test_session_bad_side) ... ok
+test_session_bad_timezone (test_form.Tests.test_session_bad_timezone) ... ok
+test_session_duplicate_set (test_form.Tests.test_session_duplicate_set) ... ok
+test_session_exceeds_target_allowed (test_form.Tests.test_session_exceeds_target_allowed) ... ok
+test_session_missing_metrics_allowed (test_form.Tests.test_session_missing_metrics_allowed) ... ok
+test_strict_input (test_form.Tests.test_strict_input) ... ok
+test_symlink (test_form.Tests.test_symlink) ... ok
+test_unknown_field (test_form.Tests.test_unknown_field) ... ok
+test_unsafe_path (test_form.Tests.test_unsafe_path) ... ok
+test_unsafe_video (test_form.Tests.test_unsafe_video) ... ok
+test_valid_circuit (test_form.Tests.test_valid_circuit) ... ok
+test_week_out_of_range (test_form.Tests.test_week_out_of_range) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 7.822s
+
+OK

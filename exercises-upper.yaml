@@ -1,0 +1,989 @@
+schema_version: '1.0'
+kind: exercise_library
+exercises:
+- id: scapular_pull_up
+  revision: 1
+  name: Scapular pull-ups
+  category: warmup
+  description: Straight-arm scapular movement in a hanging position.
+  equipment:
+  - pull-up bar
+  muscles:
+    primary:
+    - lower trapezius
+    - latissimus dorsi
+    secondary:
+    - rhomboids
+    - forearm flexors
+  technique:
+    cues:
+    - Keep elbows straight throughout.
+    - Move the shoulder blades down to lift the body slightly.
+    - Return slowly; do not turn it into a bent-arm pull-up.
+    - Let the shoulder blades rise naturally between controlled repetitions.
+    common_mistakes:
+    - Bending the elbows
+    - using a swinging start.
+    precautions:
+    - Use foot assistance if a full hang is uncomfortable.
+  media:
+    images:
+    - asset_id: scapular_pull_up_diagram
+      alt: Scapular pull-ups — schematic of Start and Finish
+    videos:
+    - title: 'Original tutorial link (unverified): Scapular pull-ups'
+      url: https://www.youtube.com/watch?v=inxW0UX9b5A
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Scapular+pull-ups+exercise+proper+form+short+demonstration
+      link_type: search
+- id: band_shoulder_pass_through
+  revision: 1
+  name: Band shoulder pass-throughs
+  category: mobility
+  description: Controlled shoulder mobility through an overhead arc.
+  equipment:
+  - light resistance band
+  muscles:
+    primary:
+    - deltoids
+    - rotator cuff
+    secondary:
+    - scapular stabilizers
+  technique:
+    cues:
+    - Use a wide grip and very light tension.
+    - Keep ribs down and elbows straight.
+    - Only travel through a comfortable, pain-free range.
+    - Move both arms together and widen the grip if needed.
+    common_mistakes:
+    - Forcing the band behind the body
+    - arching the lower back.
+    precautions:
+    - Do not force painful or restricted shoulder range.
+  media:
+    images:
+    - asset_id: band_shoulder_pass_through_diagram
+      alt: Band shoulder pass-throughs — schematic of In front and Overhead
+    videos:
+    - title: Shoulder pass-through demonstration
+      url: https://youtu.be/gTdAO2eCPGE
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=band+shoulder+pass+through+shoulder+mobility+exercise+demo
+      link_type: search
+- id: hollow_hold
+  revision: 1
+  name: Hollow body hold
+  category: core
+  description: Supine anti-extension hold used to develop whole-body tension.
+  equipment:
+  - exercise mat
+  muscles:
+    primary:
+    - rectus abdominis
+    - obliques
+    secondary:
+    - hip flexors
+  technique:
+    cues:
+    - Press the lower back into the floor.
+    - Keep ribs down and shoulders slightly lifted.
+    - Bend knees or raise legs if the back arches.
+    - Breathe normally while maintaining the position.
+    common_mistakes:
+    - Holding breath
+    - lifting legs too low and arching the back.
+    precautions:
+    - Shorten the lever if lumbar discomfort develops.
+  media:
+    images:
+    - asset_id: hollow_hold_diagram
+      alt: Hollow body hold — schematic of Hold
+    videos:
+    - title: 'Original tutorial link (unverified): Hollow body hold'
+      url: https://www.youtube.com/watch?v=HAfUt2Cco74
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Hollow+body+hold+exercise+proper+form+short+demonstration
+      link_type: search
+- id: pull_up
+  revision: 1
+  name: Pull-up (overhand grip)
+  category: strength
+  description: Controlled overhand vertical pull from a comfortable hang.
+  equipment:
+  - pull-up bar
+  muscles:
+    primary:
+    - latissimus dorsi
+    - biceps brachii
+    - brachialis
+    secondary:
+    - upper back
+    - forearm flexors
+  technique:
+    cues:
+    - Use a secure overhand grip.
+    - Pull evenly without swinging.
+    - Lower under control.
+    - Drive elbows down and keep the neck neutral.
+    common_mistakes:
+    - Kicking
+    - reaching the chin with neck extension
+    - dropping into the hang.
+    precautions:
+    - Use a band or foot support if full bodyweight cannot be controlled.
+  media:
+    images:
+    - asset_id: pull_up_diagram
+      alt: Pull-up (overhand grip) — schematic of Start and Finish
+    videos:
+    - title: 'Tutorial: Pull-up (overhand grip)'
+      url: https://www.youtube.com/watch?v=eGo4IYlbE5g
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Easy+pull-ups+exercise+proper+form+short+demonstration
+      link_type: search
+  progressions:
+    harder:
+    - id: explosive_high_pull_up
+      revision: 1
+- id: feet_assisted_muscle_up_transition
+  revision: 1
+  name: Feet-assisted muscle-up transitions
+  category: skill
+  description: Foot-supported turnover drill between a bar pull and dip.
+  equipment:
+  - secure low bar
+  - stable platform if required
+  muscles:
+    primary:
+    - latissimus dorsi
+    - biceps brachii
+    - pectoralis major
+    - triceps brachii
+    secondary:
+    - anterior deltoid
+    - forearm flexors
+  technique:
+    cues:
+    - Set a low bar and keep feet supported.
+    - Pull close to the bar and roll both elbows over together.
+    - Use the legs only as needed; avoid a one-arm turnover.
+    - Bring the chest over the bar as the wrists roll around it.
+    common_mistakes:
+    - Launching with the legs
+    - one-elbow turnover
+    - bar drifting away.
+    precautions:
+    - Use stable footing and stop with wrist, elbow or shoulder pain.
+  media:
+    images:
+    - asset_id: feet_assisted_muscle_up_transition_diagram
+      alt: Feet-assisted muscle-up transitions — schematic of Start and Finish
+    videos:
+    - title: 'RXGYMNASTICS: low-bar strict transition'
+      url: https://www.youtube.com/watch?v=wdSCo-o5m3E&t=7s
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=feet+assisted+low+bar+muscle+up+transition+drill+calisthenics+tutorial
+      link_type: search
+  progressions:
+    harder:
+    - id: band_muscle_up
+      revision: 1
+- id: band_muscle_up
+  revision: 1
+  name: Band-assisted muscle-ups
+  category: skill
+  description: Band-assisted bar muscle-up integrating the pull, turnover and press.
+  equipment:
+  - pull-up bar
+  - resistance band
+  - stable step if required
+  muscles:
+    primary:
+    - latissimus dorsi
+    - biceps brachii
+    - pectoralis major
+    - triceps brachii
+    secondary:
+    - anterior deltoid
+    - forearm flexors
+    - abdominals
+  technique:
+    cues:
+    - Secure the band and bar; check the band for damage.
+    - Pull high and close, then turn both elbows over together.
+    - Choose enough assistance for clean reps; avoid uncontrolled drops.
+    - Use a repeatable band setup and control the return to the hang.
+    common_mistakes:
+    - Asymmetric turnover
+    - uncontrolled descent
+    - excessive swing.
+    precautions:
+    - Inspect the band and anchor; keep face clear of a stretched band; use safe mounting and dismounting.
+  media:
+    images:
+    - asset_id: band_muscle_up_diagram
+      alt: Band-assisted muscle-ups — schematic of Start and Finish
+    videos:
+    - title: 'Original tutorial link (unverified): Band-assisted muscle-ups'
+      url: https://www.youtube.com/watch?v=TLNhM6lUGZw&t=64
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=band+assisted+bar+muscle+up+tutorial+calisthenicmovement
+      link_type: search
+  progressions:
+    easier:
+    - id: feet_assisted_muscle_up_transition
+      revision: 1
+- id: skin_the_cat
+  revision: 1
+  name: Skin the cat
+  category: skill
+  description: Controlled tucked rotation into shoulder extension and back to the starting position.
+  equipment:
+  - gymnastics rings
+  - clear landing area
+  muscles:
+    primary:
+    - latissimus dorsi
+    - shoulder extensors
+    - abdominals
+    secondary:
+    - biceps brachii
+    - rotator cuff
+    - forearm flexors
+  technique:
+    cues:
+    - Use low rings, a clear landing area and foot assistance if needed.
+    - Tuck tightly and rotate slowly with straight arms.
+    - Only enter comfortable shoulder extension; reverse without dropping.
+    - Keep the tuck close and reverse the motion before control is lost.
+    common_mistakes:
+    - Dropping into the German hang
+    - forcing depth
+    - bending the arms to compensate.
+    precautions:
+    - Start with low rings and foot support; avoid painful shoulder extension.
+  media:
+    images:
+    - asset_id: skin_the_cat_diagram
+      alt: Skin the cat — schematic of Inverted tuck and Assisted German hang
+    videos:
+    - title: 'Tutorial: Skin the cat'
+      url: https://www.youtube.com/watch?v=0xwVQ2ce7po
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Skin+the+cat+exercise+proper+form+short+demonstration
+      link_type: search
+- id: tuck_back_lever
+  revision: 1
+  name: Tuck back lever
+  category: skill
+  description: Face-down horizontal tuck hold with straight arms behind the torso.
+  equipment:
+  - gymnastics rings
+  - optional resistance band
+  muscles:
+    primary:
+    - anterior deltoid
+    - pectoralis major
+    - shoulder flexors
+    secondary:
+    - biceps brachii
+    - abdominals
+    - glutes
+  technique:
+    cues:
+    - Keep elbows straight without forcing hyperextension.
+    - Maintain face-down horizontal torso and a compact tuck.
+    - Use feet or a band for assistance; stop for shoulder or biceps tendon pain.
+    - Enter and exit with assistance until the position is controlled.
+    common_mistakes:
+    - Forcing elbow hyperextension
+    - sagging hips
+    - dropping out of the hold.
+    precautions:
+    - Progress straight-arm loading gradually; stop with anterior shoulder or distal biceps pain.
+  media:
+    images:
+    - asset_id: tuck_back_lever_diagram
+      alt: Tuck back lever — schematic of Face down · hold
+    videos:
+    - title: 'Tutorial: Tuck back lever'
+      url: https://www.youtube.com/watch?v=0xwVQ2ce7po&t=160
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Tuck+back+lever+exercise+proper+form+short+demonstration
+      link_type: search
+- id: straight_bar_dip
+  revision: 1
+  name: Straight-bar dips
+  category: strength
+  description: Press from a controlled dip position to support above a straight bar.
+  equipment:
+  - secure straight bar
+  - stable step if required
+  muscles:
+    primary:
+    - triceps brachii
+    - pectoralis major
+    secondary:
+    - anterior deltoid
+    - abdominals
+  technique:
+    cues:
+    - Keep a secure grip and shoulders controlled.
+    - Lower only as far as comfortable; do not force deep extension.
+    - Press up evenly to a stable support.
+    - Keep wrists secure and torso close to the bar.
+    common_mistakes:
+    - Bouncing out of the bottom
+    - shoulder collapse
+    - asymmetric press.
+    precautions:
+    - Use foot assistance when needed and avoid painful depth.
+  media:
+    images:
+    - asset_id: straight_bar_dip_diagram
+      alt: Straight-bar dips — schematic of Support and Lower
+    videos:
+    - title: 'Tutorial: Straight-bar dips'
+      url: https://www.youtube.com/watch?v=6rhowlOcTn0
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=straight+bar+dips+calisthenics+exercise+technique+tutorial
+      link_type: search
+- id: hanging_leg_raise
+  revision: 1
+  name: Hanging straight-leg raises
+  category: core
+  description: Straight-leg raise with active pelvic curl from a stable hang.
+  equipment:
+  - pull-up bar
+  muscles:
+    primary:
+    - rectus abdominis
+    - hip flexors
+    secondary:
+    - obliques
+    - forearm flexors
+  technique:
+    cues:
+    - Avoid swinging and keep shoulders active.
+    - Lift straight legs and curl pelvis upward at the top.
+    - Lower slowly; regress to bent knees if grip or control fails.
+    - Exhale as the pelvis curls; keep the return controlled.
+    common_mistakes:
+    - Swinging
+    - only flexing the hips
+    - dropping the legs.
+    precautions:
+    - Bend knees or use a supported station if grip or shoulder tolerance limits control.
+  media:
+    images:
+    - asset_id: hanging_leg_raise_diagram
+      alt: Hanging straight-leg raises — schematic of Start and Finish
+    videos:
+    - title: 'Tutorial: Hanging straight-leg raises'
+      url: https://www.youtube.com/watch?v=AEtTmtcBSOM
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=strict+hanging+straight+leg+raises+pelvic+tilt+abs+tutorial
+      link_type: search
+  alternatives:
+  - id: captains_chair_leg_raise
+    revision: 1
+- id: ab_wheel_rollout
+  revision: 1
+  name: Ab-wheel rollouts
+  category: core
+  description: Kneeling rollout that challenges trunk anti-extension.
+  equipment:
+  - ab wheel
+  - exercise mat
+  muscles:
+    primary:
+    - rectus abdominis
+    - obliques
+    secondary:
+    - latissimus dorsi
+    - serratus anterior
+    - triceps brachii
+  technique:
+    cues:
+    - Brace with ribs down and pelvis controlled.
+    - Roll out only as far as you can without lumbar arching.
+    - Return using abdominal tension; keep shoulders comfortable.
+    - Move hips and shoulders together; begin with a shorter range if needed.
+    common_mistakes:
+    - Lumbar sagging
+    - pulling back solely with the arms
+    - excessive hip piking.
+    precautions:
+    - Stop before losing trunk control; avoid painful shoulder or lumbar range.
+  media:
+    images:
+    - asset_id: ab_wheel_rollout_diagram
+      alt: Ab-wheel rollouts — schematic of Start and Finish
+    videos:
+    - title: 'Tutorial: Ab-wheel rollouts'
+      url: https://www.youtube.com/watch?v=PK4n7qJpOhM
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Ab-wheel+rollouts+exercise+proper+form+short+demonstration
+      link_type: search
+- id: machine_lateral_raise
+  revision: 1
+  name: Machine lateral raises
+  category: strength
+  description: Machine-based shoulder abduction for lateral deltoid loading.
+  equipment:
+  - lateral raise machine
+  muscles:
+    primary:
+    - lateral deltoid
+    secondary:
+    - supraspinatus
+    - upper trapezius
+  technique:
+    cues:
+    - Align shoulders with the machine pivot.
+    - Raise through the elbows without shrugging or torso swing.
+    - Lower under control; use comfortable shoulder-height range.
+    - Set the pad contact and seat height to suit the machine.
+    common_mistakes:
+    - Shrugging
+    - jerking the stack
+    - forcing excessive elevation.
+    precautions:
+    - Use a pain-free arc and avoid pinching sensations.
+  media:
+    images:
+    - asset_id: machine_lateral_raise_diagram
+      alt: Machine lateral raises — schematic of Start and Finish
+    videos:
+    - title: 'Original tutorial link (unverified): Machine lateral raises'
+      url: https://www.youtube.com/watch?v=0o07iGKUarI
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Machine+lateral+raises+exercise+proper+form+short+demonstration
+      link_type: search
+  alternatives:
+  - id: cable_lateral_raise
+    revision: 1
+- id: cable_biceps_curl
+  revision: 1
+  name: Cable biceps curls
+  category: strength
+  description: Standing elbow flexion against cable resistance.
+  equipment:
+  - low cable station
+  - straight or EZ handle
+  muscles:
+    primary:
+    - biceps brachii
+    - brachialis
+    secondary:
+    - brachioradialis
+    - forearm flexors
+  technique:
+    cues:
+    - Keep upper arms near your torso and wrists neutral.
+    - Curl without leaning or moving the shoulders forward.
+    - Choose a resistance you can control without elbow or tendon irritation.
+    - Keep elbows stable and lower to a comfortable extension.
+    common_mistakes:
+    - Torso swing
+    - wrist flexion
+    - shoulders driving the handle.
+    precautions:
+    - Avoid direct loading that aggravates the elbow or biceps tendon.
+  media:
+    images:
+    - asset_id: cable_biceps_curl_diagram
+      alt: Cable biceps curls — schematic of Start and Finish
+    videos:
+    - title: 'Original tutorial link (unverified): Cable biceps curls'
+      url: https://www.youtube.com/watch?v=AsAVbj7puKo
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=standing+straight+bar+cable+biceps+curl+exercise+demonstration
+      link_type: search
+- id: cable_external_rotation
+  revision: 1
+  name: Cable external rotations
+  category: strength
+  description: Light resisted external rotation with the upper arm beside the torso.
+  equipment:
+  - adjustable cable station
+  - single handle
+  muscles:
+    primary:
+    - infraspinatus
+    - teres minor
+    secondary:
+    - posterior deltoid
+    - scapular stabilizers
+  technique:
+    cues:
+    - Use a light load and elbow tucked at 90 degrees.
+    - Rotate the upper arm outward without twisting your trunk.
+    - Keep the movement slow and pain-free.
+    - Align cable at elbow height and keep a neutral wrist.
+    common_mistakes:
+    - Trunk rotation
+    - elbow drifting away
+    - excessively heavy load.
+    precautions:
+    - Work only through a comfortable range; avoid forcing end-range rotation.
+  media:
+    images:
+    - asset_id: cable_external_rotation_diagram
+      alt: Cable external rotations — schematic of Start and Finish
+    videos:
+    - title: 'FITTR: shoulder external rotation at side'
+      url: https://www.youtube.com/watch?v=J2mA6NCknlY
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=standing+cable+shoulder+external+rotation+elbow+at+side+exercise+physical+therapy
+      link_type: search
+- id: explosive_high_pull_up
+  revision: 1
+  name: Explosive high pull-ups
+  category: skill
+  description: High-velocity pull-up emphasizing vertical pulling height.
+  equipment:
+  - pull-up bar
+  muscles:
+    primary:
+    - latissimus dorsi
+    - biceps brachii
+    - brachialis
+    secondary:
+    - upper back
+    - abdominals
+    - forearm flexors
+  technique:
+    cues:
+    - Start with a secure grip and active shoulders.
+    - Pull explosively toward the lower chest, not just chin height.
+    - Stop the set as soon as pulling height or speed drops; rest fully.
+    - Keep the bar close and reset between clean efforts.
+    common_mistakes:
+    - Chasing repetitions after velocity loss
+    - large uncontrolled kip.
+    precautions:
+    - Use a secure bar with head clearance and controlled landing or lowering.
+  media:
+    images:
+    - asset_id: explosive_high_pull_up_diagram
+      alt: Explosive high pull-ups — schematic of Start and Finish
+    videos:
+    - title: 'Original tutorial link (unverified): Explosive high pull-ups'
+      url: https://www.youtube.com/watch?v=lm2dgSb271I
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Explosive+high+pull-ups+exercise+proper+form+short+demonstration
+      link_type: search
+  progressions:
+    easier:
+    - id: pull_up
+      revision: 1
+- id: tuck_front_lever
+  revision: 1
+  name: Tuck front lever hold
+  category: skill
+  description: Face-up horizontal tuck hold using straight-arm shoulder extension.
+  equipment:
+  - pull-up bar or gymnastics rings
+  - optional resistance band
+  muscles:
+    primary:
+    - latissimus dorsi
+    - teres major
+    secondary:
+    - posterior deltoid
+    - abdominals
+    - scapular stabilizers
+  technique:
+    cues:
+    - Keep straight elbows and controlled shoulder blades.
+    - Hold your torso horizontal, face up, with knees tucked.
+    - Use an easier tuck or band before losing alignment.
+    - Keep pelvis controlled and choose a tuck that preserves a horizontal torso.
+    common_mistakes:
+    - Bent elbows
+    - hips dropping
+    - holding breath.
+    precautions:
+    - Use an easier lever or band if shoulders or elbows become uncomfortable.
+  media:
+    images:
+    - asset_id: tuck_front_lever_diagram
+      alt: Tuck front lever hold — schematic of Face up · hold
+    videos:
+    - title: 'Tutorial: Tuck front lever hold'
+      url: https://www.youtube.com/watch?v=lkGhntOoLNk
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Tuck+front+lever+hold+exercise+proper+form+short+demonstration
+      link_type: search
+- id: tuck_front_lever_raise
+  revision: 1
+  name: Tuck front lever raises
+  category: skill
+  description: Dynamic straight-arm lift from a tucked hang toward a horizontal front lever.
+  equipment:
+  - pull-up bar or gymnastics rings
+  - optional resistance band
+  muscles:
+    primary:
+    - latissimus dorsi
+    - teres major
+    secondary:
+    - posterior deltoid
+    - abdominals
+  technique:
+    cues:
+    - Begin with an active hang and tuck your knees.
+    - Raise using straight-arm shoulder extension, not elbow flexion.
+    - Lower slowly; use assistance if the torso cannot reach horizontal.
+    - Pause briefly at the highest controlled position.
+    common_mistakes:
+    - Swinging into the hold
+    - elbow bending
+    - dropping on descent.
+    precautions:
+    - Keep the range within controlled shoulder and elbow loading.
+  media:
+    images:
+    - asset_id: tuck_front_lever_raise_diagram
+      alt: Tuck front lever raises — schematic of Start and Finish
+    videos:
+    - title: 'Tutorial: Tuck front lever raises'
+      url: https://www.youtube.com/watch?v=0xwVQ2ce7po&t=270
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Tuck+front+lever+raises+exercise+proper+form+short+demonstration
+      link_type: search
+- id: captains_chair_leg_raise
+  revision: 1
+  name: Captain’s chair straight-leg raises
+  category: core
+  description: Supported straight-leg raise with active pelvic rotation.
+  equipment:
+  - vertical knee raise station
+  muscles:
+    primary:
+    - rectus abdominis
+    - hip flexors
+    secondary:
+    - obliques
+    - shoulder stabilizers
+  technique:
+    cues:
+    - Support forearms firmly and keep shoulders stable.
+    - Raise legs with an active pelvic curl, not momentum.
+    - Lower slowly; bend knees if the lower back arches.
+    - Press forearms gently into the pads and exhale during the curl.
+    common_mistakes:
+    - Swinging
+    - slumping into the shoulder supports
+    - only moving the thighs.
+    precautions:
+    - Use bent knees or a shorter range if the back or shoulders are uncomfortable.
+  media:
+    images:
+    - asset_id: captains_chair_leg_raise_diagram
+      alt: Captain’s chair straight-leg raises — schematic of Start and Finish
+    videos:
+    - title: 'Tutorial: Captain’s chair straight-leg raises'
+      url: https://www.youtube.com/watch?v=ghwdoXHeilk
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=captains+chair+straight+leg+raise+vertical+knee+raise+machine+exercise+demo
+      link_type: search
+  alternatives:
+  - id: hanging_leg_raise
+    revision: 1
+- id: cable_woodchopper
+  revision: 1
+  name: Cable woodchoppers
+  category: core
+  description: High-to-low resisted diagonal trunk rotation.
+  equipment:
+  - high cable station
+  - single handle or rope
+  muscles:
+    primary:
+    - obliques
+    secondary:
+    - rectus abdominis
+    - glutes
+    - shoulder stabilizers
+  technique:
+    cues:
+    - Brace before each repetition; control rotation.
+    - Allow hips and feet to rotate naturally where needed, not forced lumbar twisting.
+    - Work both sides with the same controlled range.
+    - Keep the handle path repeatable and let the hips turn as appropriate.
+    common_mistakes:
+    - Jerking with the arms
+    - twisting the low back at end range.
+    precautions:
+    - Use moderate resistance and a comfortable rotational range.
+  media:
+    images:
+    - asset_id: cable_woodchopper_diagram
+      alt: Cable woodchoppers — schematic of Start and Finish
+    videos:
+    - title: 'Original tutorial link (unverified): Cable woodchoppers'
+      url: https://www.youtube.com/watch?v=Ac7rSjiPOOE
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=high+to+low+cable+woodchop+exercise+demonstration
+      link_type: search
+- id: incline_machine_chest_press
+  revision: 1
+  name: Incline machine chest press
+  category: strength
+  description: Supported incline pressing movement emphasizing the upper chest.
+  equipment:
+  - incline chest press machine
+  muscles:
+    primary:
+    - pectoralis major clavicular fibers
+    secondary:
+    - anterior deltoid
+    - triceps brachii
+  technique:
+    cues:
+    - Adjust seat so handles align near upper chest.
+    - Use a moderate incline if adjustable, with shoulders supported.
+    - Press smoothly; stop short of painful depth or hard lockout.
+    - Keep feet planted and wrists aligned with the handles.
+    common_mistakes:
+    - Shoulders rolling forward
+    - bouncing from the bottom
+    - excessive back arch.
+    precautions:
+    - Adjust seat and depth to your shoulder comfort; follow machine safety instructions.
+  media:
+    images:
+    - asset_id: incline_machine_chest_press_diagram
+      alt: Incline machine chest press — schematic of Start and Finish
+    videos:
+    - title: 'Live Lean TV: incline machine chest press'
+      url: https://www.youtube.com/watch?v=ycJk61Olw1Q
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=incline+chest+press+machine+upper+chest+exercise+demonstration
+      link_type: search
+- id: pec_deck_fly
+  revision: 1
+  name: Pec deck fly
+  category: strength
+  description: Supported horizontal shoulder adduction with a nearly fixed elbow angle.
+  equipment:
+  - pec deck machine
+  muscles:
+    primary:
+    - pectoralis major
+    secondary:
+    - anterior deltoid
+  technique:
+    cues:
+    - Align shoulder joints with machine pivots.
+    - Maintain a soft elbow bend and controlled stretch.
+    - Bring arms together without shrugging; avoid forcing deep shoulder extension.
+    - Bring the arms together in an arc and control the return.
+    common_mistakes:
+    - Turning the fly into a press
+    - excessive stretch
+    - shrugging.
+    precautions:
+    - Set start range conservatively and avoid painful shoulder extension.
+  media:
+    images:
+    - asset_id: pec_deck_fly_diagram
+      alt: Pec deck fly — schematic of Open arms and Bring together
+    videos:
+    - title: 'Coach Kelly: pec deck chest fly'
+      url: https://www.youtube.com/watch?v=wsNAD1BpiaE&t=9s
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=pec+deck+machine+chest+fly+exercise+demonstration
+      link_type: search
+- id: cable_lateral_raise
+  revision: 1
+  name: Cable lateral raises
+  category: strength
+  description: Unilateral cable shoulder abduction with controlled resistance.
+  equipment:
+  - low cable station
+  - single handle
+  muscles:
+    primary:
+    - lateral deltoid
+    secondary:
+    - supraspinatus
+    - upper trapezius
+  technique:
+    cues:
+    - Use a light load with a stable torso.
+    - Lead with the elbow; avoid shrugging and swinging.
+    - Raise to a comfortable height and control the lowering.
+    - Keep the cable path clear and raise slightly in front of the torso if comfortable.
+    common_mistakes:
+    - Leaning to swing the load
+    - shrugging
+    - pulling with the wrist.
+    precautions:
+    - Use a comfortable arm path and avoid painful arcs.
+  media:
+    images:
+    - asset_id: cable_lateral_raise_diagram
+      alt: Cable lateral raises — schematic of Start and Finish
+    videos:
+    - title: 'Original tutorial link (unverified): Cable lateral raises'
+      url: https://www.youtube.com/watch?v=epjuphvl0is
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=single+arm+cable+lateral+raise+exercise+demonstration
+      link_type: search
+  alternatives:
+  - id: machine_lateral_raise
+    revision: 1
+- id: reverse_pec_deck
+  revision: 1
+  name: Reverse pec deck
+  category: strength
+  description: Supported horizontal shoulder abduction for posterior deltoids.
+  equipment:
+  - reverse fly or pec deck machine
+  muscles:
+    primary:
+    - posterior deltoid
+    secondary:
+    - middle trapezius
+    - rhomboids
+  technique:
+    cues:
+    - Adjust the seat so hands are near shoulder level.
+    - Open arms with a slight elbow bend; avoid shrugging.
+    - Control return; keep chest supported.
+    - Keep chest against the pad and use a consistent arm path.
+    common_mistakes:
+    - Jerking
+    - excessive shrugging
+    - changing elbow bend to move the load.
+    precautions:
+    - Limit the range if the shoulder feels pinched or unstable.
+  media:
+    images:
+    - asset_id: reverse_pec_deck_diagram
+      alt: Reverse pec deck — schematic of Arms forward and Open arms
+    videos:
+    - title: 'Coach Kelly: reverse pec deck'
+      url: https://www.youtube.com/watch?v=wsNAD1BpiaE&t=121s
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=reverse+pec+deck+rear+delt+fly+exercise+demonstration
+      link_type: search
+assets:
+- id: scapular_pull_up_diagram
+  storage: file
+  path: assets/scapular_pull_up.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: band_shoulder_pass_through_diagram
+  storage: file
+  path: assets/band_shoulder_pass_through.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: hollow_hold_diagram
+  storage: file
+  path: assets/hollow_hold.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: pull_up_diagram
+  storage: file
+  path: assets/pull_up.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: feet_assisted_muscle_up_transition_diagram
+  storage: file
+  path: assets/feet_assisted_muscle_up_transition.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: band_muscle_up_diagram
+  storage: file
+  path: assets/band_muscle_up.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: skin_the_cat_diagram
+  storage: file
+  path: assets/skin_the_cat.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: tuck_back_lever_diagram
+  storage: file
+  path: assets/tuck_back_lever.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: straight_bar_dip_diagram
+  storage: file
+  path: assets/straight_bar_dip.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: hanging_leg_raise_diagram
+  storage: file
+  path: assets/hanging_leg_raise.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: ab_wheel_rollout_diagram
+  storage: file
+  path: assets/ab_wheel_rollout.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: machine_lateral_raise_diagram
+  storage: file
+  path: assets/machine_lateral_raise.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: cable_biceps_curl_diagram
+  storage: file
+  path: assets/cable_biceps_curl.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: cable_external_rotation_diagram
+  storage: file
+  path: assets/cable_external_rotation.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: explosive_high_pull_up_diagram
+  storage: file
+  path: assets/explosive_high_pull_up.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: tuck_front_lever_diagram
+  storage: file
+  path: assets/tuck_front_lever.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: tuck_front_lever_raise_diagram
+  storage: file
+  path: assets/tuck_front_lever_raise.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: captains_chair_leg_raise_diagram
+  storage: file
+  path: assets/captains_chair_leg_raise.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: cable_woodchopper_diagram
+  storage: file
+  path: assets/cable_woodchopper.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: incline_machine_chest_press_diagram
+  storage: file
+  path: assets/incline_machine_chest_press.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: pec_deck_fly_diagram
+  storage: file
+  path: assets/pec_deck_fly.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: cable_lateral_raise_diagram
+  storage: file
+  path: assets/cable_lateral_raise.png
+  credit: Form original website schematic, rasterized for FWS 1.0
+- id: reverse_pec_deck_diagram
+  storage: file
+  path: assets/reverse_pec_deck.png
+  credit: Form original website schematic, rasterized for FWS 1.0

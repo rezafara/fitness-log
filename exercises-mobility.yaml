@@ -1,0 +1,220 @@
+schema_version: '1.0'
+kind: exercise_library
+exercises:
+- id: dynamic_hip_mobility
+  revision: 1
+  name: Dynamic hip mobility
+  category: mobility
+  description: Gentle active hip rotation and range preparation.
+  equipment: []
+  muscles:
+    primary:
+    - hip rotators
+    secondary:
+    - gluteals
+    - adductors
+  technique:
+    cues:
+    - Choose controlled standing hip circles or seated 90/90 switches.
+    - Move slowly through comfortable hip range.
+    - Keep the knees free of forced twisting.
+    common_mistakes:
+    - Rushing through range
+    - Forcing knee rotation
+    precautions:
+    - Avoid painful hip or knee positions.
+  media:
+    images:
+    - asset_id: dynamic_hip_mobility_diagram
+      alt: Dynamic hip mobility — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=dynamic+standing+hip+circles+warm+up+exercise+demonstration
+      link_type: search
+- id: wrist_mobility
+  revision: 1
+  name: Wrist preparation
+  category: mobility
+  description: Gentle wrist circles and supported wrist rocks.
+  equipment:
+  - mat
+  muscles:
+    primary:
+    - forearm flexors
+    - forearm extensors
+    secondary: []
+  technique:
+    cues:
+    - Warm up with unloaded circles.
+    - Place palms down and shift gently forward.
+    - Keep pressure comfortable and progress gradually.
+    common_mistakes:
+    - Forcing wrist extension
+    - Loading painful positions
+    precautions:
+    - Avoid full weight bearing if wrists hurt.
+  media:
+    images:
+    - asset_id: wrist_mobility_diagram
+      alt: Wrist preparation — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=wrist+warm+up+handstand+wrist+rocks+calisthenics+tutorial
+      link_type: search
+- id: sun_salutation
+  revision: 1
+  name: Sun salutation A
+  category: mobility
+  description: Gentle yoga flow linking breath and movement.
+  equipment:
+  - mat
+  muscles:
+    primary:
+    - shoulders
+    - hip muscles
+    secondary:
+    - trunk
+    - legs
+  technique:
+    cues:
+    - Move at your own breathing rhythm.
+    - Step back rather than jump when tired.
+    - Use a comfortable version of plank and forward fold.
+    - Keep shoulders and wrists comfortable.
+    common_mistakes:
+    - Forcing deep folds
+    - Rushing transitions
+    precautions:
+    - Use knee-supported plank or omit loaded wrist positions when needed.
+  media:
+    images:
+    - asset_id: sun_salutation_diagram
+      alt: Sun salutation A — schematic position guide
+    videos:
+    - title: Desa Yogi — sun salutation segment (long class, from 0:49)
+      url: https://www.youtube.com/watch?v=DpRh6nwNkJ0&t=49s
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=sun+salutation+A+slow+step+by+step+yoga+tutorial
+      link_type: search
+- id: thoracic_rotation
+  revision: 1
+  name: Quadruped thoracic rotation
+  category: mobility
+  description: Gentle upper-back rotation from all fours.
+  equipment:
+  - mat
+  muscles:
+    primary:
+    - thoracic rotators
+    secondary:
+    - scapular stabilizers
+  technique:
+    cues:
+    - Keep hips relatively still.
+    - Rotate chest smoothly.
+    - Follow your hand with your gaze if comfortable.
+    common_mistakes:
+    - Twisting from lower back
+    - Forcing neck rotation
+    precautions:
+    - Keep range pain-free.
+  media:
+    images:
+    - asset_id: thoracic_rotation_diagram
+      alt: Quadruped thoracic rotation — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=quadruped+thoracic+rotation+open+book+exercise+tutorial
+      link_type: search
+- id: wall_handstand
+  revision: 1
+  name: Wall-assisted handstand practice
+  category: skill
+  description: Submaximal handstand alignment and balance practice.
+  equipment:
+  - clear wall
+  - non-slip floor
+  muscles:
+    primary:
+    - deltoids
+    - triceps
+    secondary:
+    - trunk
+    - forearms
+    - scapular stabilizers
+  technique:
+    cues:
+    - Warm up wrists first.
+    - Use a safe wall entry and practice a controlled exit.
+    - Push tall through shoulders and keep elbows straight.
+    - Stop before alignment or control deteriorates.
+    common_mistakes:
+    - Kicking excessively hard
+    - Overarching lower back
+    - Practicing to exhaustion
+    precautions:
+    - Clear the area; omit if wrist or shoulder pain occurs.
+  media:
+    images:
+    - asset_id: wall_handstand_diagram
+      alt: Wall-assisted handstand practice — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=wall+handstand+kick+up+alignment+safe+exit+tutorial
+      link_type: search
+- id: easy_yoga
+  revision: 1
+  name: Easy yoga and stretching
+  category: recovery
+  description: Self-selected gentle mobility and stretching.
+  equipment:
+  - mat
+  muscles:
+    primary:
+    - varies by pose
+    secondary:
+    - trunk stabilizers
+  technique:
+    cues:
+    - Breathe normally and stay within comfortable range.
+    - Choose restorative poses on recovery days.
+    - Avoid turning recovery into strength training.
+    common_mistakes:
+    - Forcing range
+    - Long loaded holds when fatigued
+    precautions:
+    - Skip movements that provoke joint pain.
+  media:
+    images:
+    - asset_id: easy_yoga_diagram
+      alt: Easy yoga and stretching — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=gentle+recovery+yoga+short+full+body+stretching+tutorial
+      link_type: search
+assets:
+- id: dynamic_hip_mobility_diagram
+  storage: file
+  path: assets/dynamic_hip_mobility.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: wrist_mobility_diagram
+  storage: file
+  path: assets/wrist_mobility.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: sun_salutation_diagram
+  storage: file
+  path: assets/sun_salutation.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: thoracic_rotation_diagram
+  storage: file
+  path: assets/thoracic_rotation.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: wall_handstand_diagram
+  storage: file
+  path: assets/wall_handstand.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: easy_yoga_diagram
+  storage: file
+  path: assets/easy_yoga.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing

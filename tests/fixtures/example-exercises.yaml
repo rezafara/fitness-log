@@ -1,0 +1,49 @@
+schema_version: '1.0'
+kind: exercise_library
+exercises:
+- id: band_muscle_up
+  revision: 1
+  name: Band-assisted bar muscle-up
+  category: skill
+  equipment:
+  - pull-up bar
+  - resistance band
+  technique:
+    cues:
+    - Use a smooth, symmetrical turnover.
+    - Stop before technique deteriorates.
+- id: tuck_front_lever
+  revision: 1
+  name: Tuck front lever
+  category: skill
+  equipment:
+  - pull-up bar
+  technique:
+    cues:
+    - Maintain straight elbows and a horizontal torso.
+- id: romanian_deadlift
+  revision: 1
+  name: Romanian deadlift
+  category: strength
+  equipment:
+  - barbell
+  technique:
+    cues:
+    - Hinge at the hips and control the lowering phase.
+- id: easy_run
+  revision: 1
+  name: Easy run
+  category: cardio
+  equipment: []
+  technique:
+    cues:
+    - Maintain conversational effort.
+- id: hollow_hold
+  revision: 1
+  name: Hollow body hold
+  category: core
+  equipment: []
+  technique:
+    cues:
+    - Keep the lower back in contact with the floor.
+assets: []

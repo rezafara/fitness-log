@@ -1,0 +1,80 @@
+Form / 03 verification
+
+Python compiler: 35 tests passed (python -m unittest discover -s tests -q).
+
+Renderer regression (simulated fetch and test-only IndexedDB double):
+PASS Registry and real six-template program loaded
+PASS Mobile viewport has no horizontal overflow
+PASS Day A generated all 14 exercises
+PASS Quick completion toggles
+PASS Set form records reps without resetting completion
+PASS Embedded illustration loads and tutorial links rendered
+PASS Rest timer starts
+PASS Pause and resume
+PASS Timer dismissed
+PASS Day B all exercises
+PASS One side does not complete a pair
+PASS Both sides complete pair
+PASS Isometric form
+PASS Strength metrics
+PASS Explicit replacement and actual weight basis
+PASS Substitute name rendered
+PASS Export passes Python structural and semantic session validation
+PASS Actual RDL measurements preserved
+PASS Unattempted sets not fabricated
+PASS Cardio fields from schema
+PASS Cardio replacement
+PASS Endurance template
+PASS Mobility template
+PASS In-memory draft survives workout changes
+PASS Unfamiliar second program loaded
+PASS Circuit rounds render in order
+PASS No rest after last circuit entry
+PASS Distance target form
+PASS Attempt target form
+PASS Open activity does not invent metrics
+PASS Week-specific schedule switches to rest
+PASS In-memory draft survives switching plans
+PASS No uncaught JavaScript errors
+33 UI checks passed (simulated fetch).
+
+History integration (simulated fetch and test-only IndexedDB double):
+PASS Autosave acknowledges transaction completion
+PASS Independent database instance rehydrates draft
+PASS Unfinished workout appears in history
+PASS Resume restores recorded completion
+PASS Saved session exports valid FWS data
+PASS Finished draft is replaced with fresh workout
+PASS Saved history lists completed workout
+PASS Previous performance appears on matching exercise
+PASS Previous actual weight and reps shown
+PASS Working sets not shown for warm-up
+PASS Backup includes history and no empty draft
+PASS Identical backup restore is idempotent
+PASS Conflicting backup rejected without disabling database
+PASS CSV contains individual metrics
+PASS Activation saved and visible
+PASS Partial first week omits slots before start
+PASS Reopened database retains session and activation
+PASS Monday anchor increments partial week correctly
+PASS Prior-version individual FWS session imported
+PASS Stale concurrent draft writer cannot overwrite persisted data
+PASS No uncaught JavaScript errors
+21 history checks passed (simulated fetch and test-only IndexedDB double).
+
+Native browser attempt (not a passing test):
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/opt/pyvenv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:33547/
+Call log:
+  - navigating to "http://127.0.0.1:33547/", waiting until "load"
+

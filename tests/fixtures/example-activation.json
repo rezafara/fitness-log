@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "kind": "program_activation",
+  "id": "demo-cycle-001",
+  "program_ref": {
+    "id": "hybrid_schema_demo",
+    "version": "1.0.0"
+  },
+  "start_date": "2026-12-14",
+  "time_zone": "Europe/Berlin",
+  "status": "active"
+}

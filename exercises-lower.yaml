@@ -1,0 +1,714 @@
+schema_version: '1.0'
+kind: exercise_library
+exercises:
+- id: bodyweight_squat
+  revision: 1
+  name: Bodyweight squat
+  category: warmup
+  description: Unloaded squat pattern.
+  equipment: []
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - adductors
+    - trunk stabilizers
+  technique:
+    cues:
+    - Brace your trunk and keep the whole foot grounded.
+    - Track knees in line with toes.
+    - Use a controlled, comfortable depth.
+    common_mistakes:
+    - Heels lifting
+    - Uncontrolled descent
+    precautions:
+    - Use a supported squat if balance is limited.
+  media:
+    images:
+    - asset_id: bodyweight_squat_diagram
+      alt: Bodyweight squat — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=bodyweight+squat+proper+form+demonstration
+      link_type: search
+- id: bodyweight_hip_hinge
+  revision: 1
+  name: Bodyweight hip hinge
+  category: warmup
+  description: Unloaded hip hinge rehearsal.
+  equipment: []
+  muscles:
+    primary:
+    - hamstrings
+    - gluteus maximus
+    secondary:
+    - spinal erectors
+  technique:
+    cues:
+    - Soften knees and push hips backward.
+    - Maintain a braced, neutral trunk.
+    - Feel the hips move rather than squatting down.
+    common_mistakes:
+    - Turning the hinge into a squat
+    - Rounding under tension
+    precautions:
+    - Use a wall or dowel for feedback.
+  media:
+    images:
+    - asset_id: bodyweight_hip_hinge_diagram
+      alt: Bodyweight hip hinge — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=bodyweight+hip+hinge+drill+exercise+demonstration
+      link_type: search
+- id: romanian_deadlift
+  revision: 1
+  name: Romanian deadlift
+  category: strength
+  description: Loaded hip hinge from standing.
+  equipment:
+  - barbell
+  - plates
+  muscles:
+    primary:
+    - hamstrings
+    - gluteus maximus
+    secondary:
+    - spinal erectors
+    - forearms
+  technique:
+    cues:
+    - Brace before each rep and keep the bar close.
+    - Soft knees; push hips back until hamstrings limit range.
+    - Do not chase the floor or round the back; stand tall without leaning back.
+    - Keep the bar near your legs throughout.
+    common_mistakes:
+    - Bar drifting forward
+    - Excessive knee bend
+    - Chasing floor depth
+    precautions:
+    - Use manageable loads and stop if sharp pain occurs.
+  media:
+    images:
+    - asset_id: romanian_deadlift_diagram
+      alt: Romanian deadlift — schematic position guide
+    videos:
+    - title: Inherited tutorial (not independently verified)
+      url: https://www.youtube.com/watch?v=CQp5I9KgdXI
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Romanian+deadlift+barbell+RDL+proper+form+demonstration+Jeff+Nippard
+      link_type: search
+- id: hack_squat
+  revision: 1
+  name: Hack squat
+  category: strength
+  description: Supported loaded knee and hip extension.
+  equipment:
+  - hack squat machine
+  muscles:
+    primary:
+    - quadriceps
+    secondary:
+    - gluteus maximus
+    - adductors
+  technique:
+    cues:
+    - Set the safety stops and keep back supported.
+    - Keep feet planted; track knees in line with toes.
+    - Use deepest comfortable range without losing pelvic control.
+    common_mistakes:
+    - Bouncing at depth
+    - Heels lifting
+    precautions:
+    - Check sled stops and load evenly.
+  media:
+    images:
+    - asset_id: hack_squat_diagram
+      alt: Hack squat — schematic position guide
+    videos:
+    - title: Coach Kelly Cues — how to use the hack squat
+      url: https://www.youtube.com/watch?v=hrciyIRwFzs
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Hack+squat+exercise+proper+form+short+demonstration
+      link_type: search
+  alternatives:
+  - id: leg_press
+    revision: 1
+  - id: barbell_back_squat
+    revision: 1
+  - id: smith_machine_squat
+    revision: 1
+  - id: belt_squat
+    revision: 1
+- id: machine_hip_thrust
+  revision: 1
+  name: Machine hip thrust
+  category: strength
+  description: Supported loaded hip extension.
+  equipment:
+  - hip thrust machine
+  muscles:
+    primary:
+    - gluteus maximus
+    secondary:
+    - hamstrings
+    - adductors
+  technique:
+    cues:
+    - Place the pad securely over the hips.
+    - Drive through feet and reach hip extension with ribs down.
+    - Avoid lumbar hyperextension; control lowering.
+    common_mistakes:
+    - Arching lower back at lockout
+    - Pad placed on abdomen
+    precautions:
+    - Check the machine latch and pad position.
+  media:
+    images:
+    - asset_id: machine_hip_thrust_diagram
+      alt: Machine hip thrust — schematic position guide
+    videos:
+    - title: Inherited tutorial (not independently verified)
+      url: https://www.youtube.com/watch?v=4GqAZZ1x4hM
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=glute+drive+machine+hip+thrust+proper+form+demonstration
+      link_type: search
+- id: seated_leg_curl
+  revision: 1
+  name: Seated leg curl
+  category: strength
+  description: Loaded knee flexion in a seated position.
+  equipment:
+  - seated leg curl machine
+  muscles:
+    primary:
+    - hamstrings
+    secondary:
+    - gastrocnemius
+  technique:
+    cues:
+    - Align knees with pivot and secure thigh pad.
+    - Curl through a comfortable full range without lifting hips.
+    - Control the return to knee extension.
+    common_mistakes:
+    - Hips lifting
+    - Uncontrolled return
+    precautions:
+    - Align the knee pivot and use pain-free range.
+  media:
+    images:
+    - asset_id: seated_leg_curl_diagram
+      alt: Seated leg curl — schematic position guide
+    videos:
+    - title: Inherited tutorial (not independently verified)
+      url: https://www.youtube.com/watch?v=Orxowest56U
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=seated+leg+curl+machine+exercise+proper+form+demonstration
+      link_type: search
+- id: leg_extension
+  revision: 1
+  name: Leg extension
+  category: strength
+  description: Isolated loaded knee extension.
+  equipment:
+  - leg extension machine
+  muscles:
+    primary:
+    - quadriceps
+    secondary: []
+  technique:
+    cues:
+    - Align knees with the machine pivot and pad above ankles.
+    - Extend smoothly without kicking or bouncing.
+    - Control lowering and use a comfortable range.
+    common_mistakes:
+    - Swinging torso
+    - Kicking the weight
+    precautions:
+    - Adjust pad and pivot to fit your anatomy.
+  media:
+    images:
+    - asset_id: leg_extension_diagram
+      alt: Leg extension — schematic position guide
+    videos:
+    - title: Inherited tutorial (not independently verified)
+      url: https://www.youtube.com/watch?v=YvFWg-oUlG8&t=34
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Leg+extension+exercise+proper+form+short+demonstration
+      link_type: search
+- id: standing_calf_raise
+  revision: 1
+  name: Standing calf raise
+  category: strength
+  description: Loaded plantar flexion with nearly straight knees.
+  equipment:
+  - calf raise machine or stable platform
+  muscles:
+    primary:
+    - gastrocnemius
+    - soleus
+    secondary:
+    - foot stabilizers
+  technique:
+    cues:
+    - Keep the ball of the foot on the platform and knees nearly straight.
+    - Lower heels under control into a comfortable stretch.
+    - Rise fully and pause; avoid bouncing or rolling ankles.
+    common_mistakes:
+    - Bouncing
+    - Ankles rolling outward
+    precautions:
+    - Use stable support; avoid painful Achilles loading.
+  media:
+    images:
+    - asset_id: standing_calf_raise_diagram
+      alt: Standing calf raise — schematic position guide
+    videos:
+    - title: Inherited tutorial (not independently verified)
+      url: https://www.youtube.com/watch?v=YvFWg-oUlG8&t=147
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Standing+calf+raises+exercise+proper+form+short+demonstration
+      link_type: search
+- id: bulgarian_split_squat
+  revision: 1
+  name: Bulgarian split squat
+  category: strength
+  description: Rear-foot-elevated unilateral squat.
+  equipment:
+  - stable bench
+  - optional dumbbells
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - adductors
+    - hip stabilizers
+  technique:
+    cues:
+    - Use a stable rear-foot support.
+    - Keep front foot grounded and descend under control.
+    - Train both legs with consistent range and control.
+    common_mistakes:
+    - Pushing excessively through rear leg
+    - Losing balance
+    precautions:
+    - Use stable support or lighter loads while learning.
+  media:
+    images:
+    - asset_id: bulgarian_split_squat_diagram
+      alt: Bulgarian split squat — schematic position guide
+    videos:
+    - title: Inherited tutorial (not independently verified)
+      url: https://www.youtube.com/watch?v=81P_n6S-5ao
+      link_type: tutorial
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Bulgarian+split+squat+proper+form+exercise+demonstration
+      link_type: search
+- id: conventional_deadlift
+  revision: 1
+  name: Conventional deadlift
+  category: strength
+  description: Floor-start barbell deadlift.
+  equipment:
+  - barbell
+  - plates
+  muscles:
+    primary:
+    - gluteus maximus
+    - quadriceps
+    - hamstrings
+    secondary:
+    - spinal erectors
+    - forearms
+  technique:
+    cues:
+    - Set bar over midfoot.
+    - Brace and take slack out before lifting.
+    - Drive through the floor and keep the bar close.
+    - Stand tall; reset each rep.
+    common_mistakes:
+    - Jerking the bar
+    - Leaning back at lockout
+    precautions:
+    - Use appropriate plate height and progressive warm-up.
+  media:
+    images:
+    - asset_id: conventional_deadlift_diagram
+      alt: Conventional deadlift — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=conventional+barbell+deadlift+setup+tutorial
+      link_type: search
+- id: trap_bar_deadlift
+  revision: 1
+  name: Trap-bar deadlift
+  category: strength
+  description: Floor-start deadlift using neutral handles.
+  equipment:
+  - trap bar
+  - plates
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - hamstrings
+    - spinal erectors
+  technique:
+    cues:
+    - Stand centered in the frame.
+    - Brace with a stable foot position.
+    - Push the floor away and rise evenly.
+    common_mistakes:
+    - Rocking forward
+    - Uneven handle loading
+    precautions:
+    - Use matching handle height and balanced plates.
+  media:
+    images:
+    - asset_id: trap_bar_deadlift_diagram
+      alt: Trap-bar deadlift — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=trap+bar+deadlift+correct+form+tutorial
+      link_type: search
+- id: barbell_back_squat
+  revision: 1
+  name: Barbell back squat
+  category: strength
+  description: Loaded squat variation.
+  equipment:
+  - barbell
+  - rack
+  - safety arms
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - adductors
+    - trunk stabilizers
+  technique:
+    cues:
+    - Set the equipment and safety stops.
+    - Brace and keep feet stable.
+    - Lower with knees tracking toes.
+    - Stand smoothly without bouncing.
+    common_mistakes:
+    - Uncontrolled depth
+    - Loss of foot pressure
+    precautions:
+    - Use a comfortable stance and machine-specific setup; do not assume loads transfer between machines.
+  media:
+    images:
+    - asset_id: barbell_back_squat_diagram
+      alt: Barbell back squat — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Barbell+back+squat+exercise+setup+proper+form
+      link_type: search
+- id: smith_machine_squat
+  revision: 1
+  name: Smith machine squat
+  category: strength
+  description: Loaded squat variation.
+  equipment:
+  - Smith machine
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - adductors
+    - trunk stabilizers
+  technique:
+    cues:
+    - Set the equipment and safety stops.
+    - Brace and keep feet stable.
+    - Lower with knees tracking toes.
+    - Stand smoothly without bouncing.
+    common_mistakes:
+    - Uncontrolled depth
+    - Loss of foot pressure
+    precautions:
+    - Use a comfortable stance and machine-specific setup; do not assume loads transfer between machines.
+  media:
+    images:
+    - asset_id: smith_machine_squat_diagram
+      alt: Smith machine squat — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Smith+machine+squat+exercise+setup+proper+form
+      link_type: search
+- id: belt_squat
+  revision: 1
+  name: Belt squat
+  category: strength
+  description: Loaded squat variation.
+  equipment:
+  - belt squat machine
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - adductors
+    - trunk stabilizers
+  technique:
+    cues:
+    - Set the equipment and safety stops.
+    - Brace and keep feet stable.
+    - Lower with knees tracking toes.
+    - Stand smoothly without bouncing.
+    common_mistakes:
+    - Uncontrolled depth
+    - Loss of foot pressure
+    precautions:
+    - Use a comfortable stance and machine-specific setup; do not assume loads transfer between machines.
+  media:
+    images:
+    - asset_id: belt_squat_diagram
+      alt: Belt squat — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Belt+squat+exercise+setup+proper+form
+      link_type: search
+- id: leg_press
+  revision: 1
+  name: Leg press
+  category: strength
+  description: Supported hip and knee extension against a sled.
+  equipment:
+  - leg press machine
+  muscles:
+    primary:
+    - quadriceps
+    - gluteus maximus
+    secondary:
+    - adductors
+  technique:
+    cues:
+    - Set safety stops and place feet securely.
+    - Lower until before pelvis rolls off pad.
+    - Press smoothly and avoid forceful knee lockout.
+    common_mistakes:
+    - Excessive depth with pelvic rounding
+    - Bouncing
+    precautions:
+    - Use machine-specific setup and controlled depth.
+  media:
+    images:
+    - asset_id: leg_press_diagram
+      alt: Leg press — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=45+degree+leg+press+machine+technique+tutorial
+      link_type: search
+- id: seated_calf_raise
+  revision: 1
+  name: Seated calf raise
+  category: strength
+  description: Bent-knee loaded plantar flexion.
+  equipment:
+  - seated calf raise machine
+  muscles:
+    primary:
+    - soleus
+    secondary:
+    - gastrocnemius
+  technique:
+    cues:
+    - Set pad over thighs.
+    - Keep forefeet supported.
+    - Lower and raise heels slowly.
+    common_mistakes:
+    - Bouncing
+    - Lifting feet off support
+    precautions:
+    - Use a comfortable Achilles range.
+  media:
+    images:
+    - asset_id: seated_calf_raise_diagram
+      alt: Seated calf raise — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=seated+calf+raise+machine+demonstration
+      link_type: search
+- id: tibialis_raise
+  revision: 1
+  name: Tibialis raise
+  category: strength
+  description: Ankle dorsiflexion against bodyweight.
+  equipment:
+  - wall or support
+  muscles:
+    primary:
+    - tibialis anterior
+    secondary: []
+  technique:
+    cues:
+    - Lean against stable support.
+    - Keep heels grounded.
+    - Lift toes towards shins and lower slowly.
+    common_mistakes:
+    - Rocking the body
+    - Bending knees to assist
+    precautions:
+    - Start with a comfortable range.
+  media:
+    images:
+    - asset_id: tibialis_raise_diagram
+      alt: Tibialis raise — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=wall+tibialis+raise+dorsiflexion+exercise+tutorial
+      link_type: search
+- id: copenhagen_plank
+  revision: 1
+  name: Copenhagen plank
+  category: core
+  description: Side support with upper leg elevated.
+  equipment:
+  - stable bench
+  - mat
+  muscles:
+    primary:
+    - hip adductors
+    - obliques
+    secondary:
+    - shoulder stabilizers
+  technique:
+    cues:
+    - Support top knee for easier leverage or ankle for harder leverage.
+    - Keep elbow below shoulder.
+    - Lift pelvis into a straight line.
+    common_mistakes:
+    - Sagging hips
+    - Overloading groin
+    precautions:
+    - Start with short lever if unfamiliar; stop for groin pain.
+  media:
+    images:
+    - asset_id: copenhagen_plank_diagram
+      alt: Copenhagen plank — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=Copenhagen+plank+short+lever+adductor+exercise+demonstration
+      link_type: search
+- id: cable_hip_abduction
+  revision: 1
+  name: Cable hip abduction
+  category: strength
+  description: Standing lateral hip abduction.
+  equipment:
+  - low cable
+  - ankle cuff
+  muscles:
+    primary:
+    - gluteus medius
+    - gluteus minimus
+    secondary:
+    - trunk stabilizers
+  technique:
+    cues:
+    - Stand tall with stable support.
+    - Move leg sideways without leaning.
+    - Control return.
+    common_mistakes:
+    - Rotating pelvis
+    - Swinging
+    precautions:
+    - Secure cuff and use light resistance.
+  media:
+    images:
+    - asset_id: cable_hip_abduction_diagram
+      alt: Cable hip abduction — schematic position guide
+    videos:
+    - title: Find a brief demonstration on YouTube
+      url: https://www.youtube.com/results?search_query=standing+cable+hip+abduction+ankle+cuff+proper+form
+      link_type: search
+assets:
+- id: bodyweight_squat_diagram
+  storage: file
+  path: assets/bodyweight_squat.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: bodyweight_hip_hinge_diagram
+  storage: file
+  path: assets/bodyweight_hip_hinge.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: romanian_deadlift_diagram
+  storage: file
+  path: assets/romanian_deadlift.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: hack_squat_diagram
+  storage: file
+  path: assets/hack_squat.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: machine_hip_thrust_diagram
+  storage: file
+  path: assets/machine_hip_thrust.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: seated_leg_curl_diagram
+  storage: file
+  path: assets/seated_leg_curl.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: leg_extension_diagram
+  storage: file
+  path: assets/leg_extension.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: standing_calf_raise_diagram
+  storage: file
+  path: assets/standing_calf_raise.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: bulgarian_split_squat_diagram
+  storage: file
+  path: assets/bulgarian_split_squat.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: conventional_deadlift_diagram
+  storage: file
+  path: assets/conventional_deadlift.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: trap_bar_deadlift_diagram
+  storage: file
+  path: assets/trap_bar_deadlift.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: barbell_back_squat_diagram
+  storage: file
+  path: assets/barbell_back_squat.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: smith_machine_squat_diagram
+  storage: file
+  path: assets/smith_machine_squat.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: belt_squat_diagram
+  storage: file
+  path: assets/belt_squat.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: leg_press_diagram
+  storage: file
+  path: assets/leg_press.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: seated_calf_raise_diagram
+  storage: file
+  path: assets/seated_calf_raise.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: tibialis_raise_diagram
+  storage: file
+  path: assets/tibialis_raise.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: copenhagen_plank_diagram
+  storage: file
+  path: assets/copenhagen_plank.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing
+- id: cable_hip_abduction_diagram
+  storage: file
+  path: assets/cable_hip_abduction.png
+  credit: Form original schematic; not an anatomical or machine-specific drawing

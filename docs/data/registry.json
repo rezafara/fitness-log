@@ -1,0 +1,14 @@
+{
+  "kind": "program_registry",
+  "programs": [
+    {
+      "bundle_path": "programs/hybrid_calisthenics_v2.json",
+      "name": "Hybrid Calisthenics & Strength — V2",
+      "program_ref": {
+        "id": "hybrid_calisthenics",
+        "version": "2.0.0"
+      }
+    }
+  ],
+  "schema_version": "1.0"
+}

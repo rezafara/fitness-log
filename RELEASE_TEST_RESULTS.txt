@@ -1,0 +1,135 @@
+FORM / 04 — FINAL VERIFICATION
+Python 38/38; renderer 33/33; history 21/21; import 16/16; current published program smoke check 1/1.
+Python builds and validation performed locally. UI checks use Chromium with simulated file fetch and a test-only transactional IndexedDB double. Native HTTP navigation blocked by administrator; native offline and Safari tests not verified. GitHub Actions workflow checked for syntax/configuration, not executed on GitHub.
+59 canonical data files unchanged from Form / 03.
+
+=== python ===
+test_all_six_example_kinds (test_form.Tests.test_all_six_example_kinds) ... ok
+test_bad_base64 (test_form.Tests.test_bad_base64) ... ok
+test_bad_circuit (test_form.Tests.test_bad_circuit) ... ok
+test_bad_range (test_form.Tests.test_bad_range) ... ok
+test_bad_workout_reference (test_form.Tests.test_bad_workout_reference) ... ok
+test_band_kg (test_form.Tests.test_band_kg) ... ok
+test_build_versioning (test_form.Tests.test_build_versioning) ... ok
+test_dependency_cycle (test_form.Tests.test_dependency_cycle) ... ok
+test_determinism (test_form.Tests.test_determinism) ... ok
+test_disjoint_weeks (test_form.Tests.test_disjoint_weeks) ... ok
+test_duplicate_entry (test_form.Tests.test_duplicate_entry) ... ok
+test_duplicate_slot (test_form.Tests.test_duplicate_slot) ... ok
+test_extra_dependency (test_form.Tests.test_extra_dependency) ... ok
+test_invalid_sets (test_form.Tests.test_invalid_sets) ... ok
+test_mime_mismatch (test_form.Tests.test_mime_mismatch) ... ok
+test_missing_asset (test_form.Tests.test_missing_asset) ... ok
+test_missing_reference (test_form.Tests.test_missing_reference) ... ok
+test_missing_transitive_reference (test_form.Tests.test_missing_transitive_reference) ... ok
+test_overlap (test_form.Tests.test_overlap) ... ok
+test_reference_regression (test_form.Tests.test_reference_regression) ... ok
+test_session_bad_date (test_form.Tests.test_session_bad_date) ... ok
+test_session_bad_end (test_form.Tests.test_session_bad_end) ... ok
+test_session_bad_round (test_form.Tests.test_session_bad_round) ... ok
+test_session_bad_side (test_form.Tests.test_session_bad_side) ... ok
+test_session_bad_timezone (test_form.Tests.test_session_bad_timezone) ... ok
+test_session_duplicate_set (test_form.Tests.test_session_duplicate_set) ... ok
+test_session_exceeds_target_allowed (test_form.Tests.test_session_exceeds_target_allowed) ... ok
+test_session_missing_metrics_allowed (test_form.Tests.test_session_missing_metrics_allowed) ... ok
+test_strict_input (test_form.Tests.test_strict_input) ... ok
+test_symlink (test_form.Tests.test_symlink) ... ok
+test_unknown_field (test_form.Tests.test_unknown_field) ... ok
+test_unsafe_path (test_form.Tests.test_unsafe_path) ... ok
+test_unsafe_video (test_form.Tests.test_unsafe_video) ... ok
+test_valid_circuit (test_form.Tests.test_valid_circuit) ... ok
+test_week_out_of_range (test_form.Tests.test_week_out_of_range) ... ok
+test_clean_build (test_release.ReleaseTests.test_clean_build) ... ok
+test_missing_old_release_rejected (test_release.ReleaseTests.test_missing_old_release_rejected) ... ok
+test_worker_determinism_and_version_changes (test_release.ReleaseTests.test_worker_determinism_and_version_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 12.479s
+
+OK
+OK: 1 program version(s), 12 offline files, release 47ad9a0ce328aee1f5ef47e7, output /tmp/tmpfrnzmztf/site
+
+=== renderer ===
+PASS Registry and real six-template program loaded
+PASS Mobile viewport has no horizontal overflow
+PASS Day A generated all 14 exercises
+PASS Quick completion toggles
+PASS Set form records reps without resetting completion
+PASS Embedded illustration loads and tutorial links rendered
+PASS Rest timer starts
+PASS Pause and resume
+PASS Timer dismissed
+PASS Day B all exercises
+PASS One side does not complete a pair
+PASS Both sides complete pair
+PASS Isometric form
+PASS Strength metrics
+PASS Explicit replacement and actual weight basis
+PASS Substitute name rendered
+PASS Export passes Python structural and semantic session validation
+PASS Actual RDL measurements preserved
+PASS Unattempted sets not fabricated
+PASS Cardio fields from schema
+PASS Cardio replacement
+PASS Endurance template
+PASS Mobility template
+PASS In-memory draft survives workout changes
+PASS Unfamiliar second program loaded
+PASS Circuit rounds render in order
+PASS No rest after last circuit entry
+PASS Distance target form
+PASS Attempt target form
+PASS Open activity does not invent metrics
+PASS Week-specific schedule switches to rest
+PASS In-memory draft survives switching plans
+PASS No uncaught JavaScript errors
+33 UI checks passed (simulated fetch).
+
+=== history ===
+PASS Autosave acknowledges transaction completion
+PASS Independent database instance rehydrates draft
+PASS Unfinished workout appears in history
+PASS Resume restores recorded completion
+PASS Saved session exports valid FWS data
+PASS Finished draft is replaced with fresh workout
+PASS Saved history lists completed workout
+PASS Previous performance appears on matching exercise
+PASS Previous actual weight and reps shown
+PASS Working sets not shown for warm-up
+PASS Backup includes history and no empty draft
+PASS Identical backup restore is idempotent
+PASS Conflicting backup rejected without disabling database
+PASS CSV contains individual metrics
+PASS Activation saved and visible
+PASS Partial first week omits slots before start
+PASS Reopened database retains session and activation
+PASS Monday anchor increments partial week correctly
+PASS Prior-version individual FWS session imported
+PASS Stale concurrent draft writer cannot overwrite persisted data
+PASS No uncaught JavaScript errors
+21 history checks passed (simulated fetch and test-only IndexedDB double).
+
+=== import ===
+PASS Portable program imported
+PASS Imported workout rendered
+PASS Export matches portable input
+PASS Imported program survives storage reopen
+PASS Same import is idempotent
+PASS Conflicting local program version rejected
+PASS Conflicting published version rejected
+PASS Exercise revision conflict across programs rejected
+PASS Missing exercise rejected
+PASS Corrupted image rejected
+PASS Unreferenced asset rejected
+PASS Duplicate JSON keys rejected
+PASS Rejected imports leave library unchanged
+PASS Version 2 backup includes locally imported program and draft
+PASS Backup restores local program and draft into independent database
+PASS No uncaught JavaScript errors
+16 import checks passed (simulated fetch and IndexedDB double).
+
+=== Published program smoke check ===
+PASS hybrid_calisthenics 2.0.0: 6 workout templates
+1 published program version(s) checked (simulated fetch).
+=== Deterministic clean build ===
+OK: 1 program version(s), 12 offline files, release 47ad9a0ce328aee1f5ef47e7, output /mnt/data/form-release/docs

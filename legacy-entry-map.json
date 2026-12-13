@@ -1,0 +1,284 @@
+[
+  {
+    "legacy_day": "A",
+    "legacy_key": "0-0",
+    "entry_ids": [
+      "scapular_pull_up"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "0-1",
+    "entry_ids": [
+      "band_shoulder_pass_through"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "0-2",
+    "entry_ids": [
+      "hollow_hold"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "0-3",
+    "entry_ids": [
+      "pull_up"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "1-0",
+    "entry_ids": [
+      "feet_assisted_muscle_up_transition"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "1-1",
+    "entry_ids": [
+      "band_muscle_up"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "2-0",
+    "entry_ids": [
+      "skin_the_cat"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "2-1",
+    "entry_ids": [
+      "tuck_back_lever"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "3-0",
+    "entry_ids": [
+      "straight_bar_dip"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "4-0",
+    "entry_ids": [
+      "hanging_leg_raise"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "4-1",
+    "entry_ids": [
+      "ab_wheel_rollout"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "5-0",
+    "entry_ids": [
+      "machine_lateral_raise"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "5-1",
+    "entry_ids": [
+      "cable_biceps_curl"
+    ]
+  },
+  {
+    "legacy_day": "A",
+    "legacy_key": "5-2",
+    "entry_ids": [
+      "cable_external_rotation"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "0-0",
+    "entry_ids": [
+      "scapular_pull_up"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "0-1",
+    "entry_ids": [
+      "band_shoulder_pass_through"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "0-2",
+    "entry_ids": [
+      "hollow_hold"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "0-3",
+    "entry_ids": [
+      "pull_up"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "1-0",
+    "entry_ids": [
+      "explosive_high_pull_up"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "1-1",
+    "entry_ids": [
+      "band_muscle_up"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "2-0",
+    "entry_ids": [
+      "tuck_front_lever"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "2-1",
+    "entry_ids": [
+      "tuck_front_lever_raise"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "3-0",
+    "entry_ids": [
+      "captains_chair_leg_raise"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "3-1",
+    "entry_ids": [
+      "cable_woodchopper"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "4-0",
+    "entry_ids": [
+      "incline_machine_chest_press"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "4-1",
+    "entry_ids": [
+      "pec_deck_fly"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "4-2",
+    "entry_ids": [
+      "cable_lateral_raise"
+    ]
+  },
+  {
+    "legacy_day": "B",
+    "legacy_key": "4-3",
+    "entry_ids": [
+      "reverse_pec_deck"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "0-0",
+    "entry_ids": [
+      "stationary_cycling"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "0-1",
+    "entry_ids": [
+      "bodyweight_squat"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "0-2",
+    "entry_ids": [
+      "dynamic_hip_mobility"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "0-3",
+    "entry_ids": [
+      "bodyweight_hip_hinge"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "0-4",
+    "entry_ids": [
+      "rdl_ramp",
+      "rdl_ramp_extra"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "1-0",
+    "entry_ids": [
+      "romanian_deadlift"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "1-1",
+    "entry_ids": [
+      "hack_squat"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "1-2",
+    "entry_ids": [
+      "machine_hip_thrust"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "0-5",
+    "entry_ids": [
+      "hack_ramp",
+      "hack_ramp_extra"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "2-0",
+    "entry_ids": [
+      "seated_leg_curl"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "2-1",
+    "entry_ids": [
+      "leg_extension"
+    ]
+  },
+  {
+    "legacy_day": "C",
+    "legacy_key": "2-2",
+    "entry_ids": [
+      "standing_calf_raise"
+    ]
+  }
+]

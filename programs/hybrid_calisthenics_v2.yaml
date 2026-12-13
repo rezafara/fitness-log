@@ -1,0 +1,1514 @@
+schema_version: '1.0'
+kind: training_program
+id: hybrid_calisthenics
+version: 2.0.0
+name: Hybrid Calisthenics & Strength — V2
+duration_weeks: 8
+description: Migrated Day A, Day B and Day C with two cardio days and optional daily
+  movement practice.
+goals:
+- muscle-up
+- skin the cat
+- front lever
+- back lever
+- strength
+- hypertrophy
+- aerobic conditioning
+- mobility
+schedule:
+- id: monday_main
+  weekday: monday
+  order: 1
+  type: workout
+  workout_id: day_a
+- id: monday_practice
+  weekday: monday
+  order: 2
+  type: workout
+  workout_id: daily_handstand_mobility
+  optional: true
+- id: tuesday_main
+  weekday: tuesday
+  order: 1
+  type: workout
+  workout_id: cardio_zone_2
+- id: tuesday_practice
+  weekday: tuesday
+  order: 2
+  type: workout
+  workout_id: daily_handstand_mobility
+  optional: true
+- id: wednesday_main
+  weekday: wednesday
+  order: 1
+  type: workout
+  workout_id: day_c
+- id: wednesday_practice
+  weekday: wednesday
+  order: 2
+  type: workout
+  workout_id: daily_handstand_mobility
+  optional: true
+- id: thursday_main
+  weekday: thursday
+  order: 1
+  type: rest
+  label: Active recovery / easy yoga
+- id: thursday_practice
+  weekday: thursday
+  order: 2
+  type: workout
+  workout_id: daily_handstand_mobility
+  optional: true
+- id: friday_main
+  weekday: friday
+  order: 1
+  type: workout
+  workout_id: day_b
+- id: friday_practice
+  weekday: friday
+  order: 2
+  type: workout
+  workout_id: daily_handstand_mobility
+  optional: true
+- id: saturday_main
+  weekday: saturday
+  order: 1
+  type: workout
+  workout_id: cardio_endurance
+- id: saturday_practice
+  weekday: saturday
+  order: 2
+  type: workout
+  workout_id: daily_handstand_mobility
+  optional: true
+- id: sunday_main
+  weekday: sunday
+  order: 1
+  type: rest
+  label: Recovery / rest
+- id: sunday_practice
+  weekday: sunday
+  order: 2
+  type: workout
+  workout_id: daily_handstand_mobility
+  optional: true
+workouts:
+- id: day_a
+  name: Muscle-up technique & back lever
+  category: mixed
+  estimated_minutes: 65
+  phases:
+  - id: warmup
+    name: Warm-up
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: scapular_pull_up
+        exercise_ref:
+          id: scapular_pull_up
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 8
+              max: 8
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+      - id: band_shoulder_pass_through
+        exercise_ref:
+          id: band_shoulder_pass_through
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 10
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            intent: easy
+      - id: hollow_hold
+        exercise_ref:
+          id: hollow_hold
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: duration_seconds
+            range:
+              min: 30
+              max: 30
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+      - id: pull_up
+        exercise_ref:
+          id: pull_up
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 4
+              max: 4
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+        notes:
+        - Warm-up only; keep repetitions easy.
+    estimated_minutes: 7
+  - id: muscle_up_technique
+    name: Muscle-up technique
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: feet_assisted_muscle_up_transition
+        exercise_ref:
+          id: feet_assisted_muscle_up_transition
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 3
+              max: 3
+          rest_seconds:
+            min: 90
+            max: 90
+          laterality: bilateral
+          loading:
+            type: assisted
+            method: feet
+          intensity:
+            intent: technical
+          tracking:
+          - quality
+          progression:
+            method: skill_quality
+            criterion: Practice symmetrical turnover before reducing foot assistance.
+      - id: band_muscle_up
+        exercise_ref:
+          id: band_muscle_up
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 2
+              max: 2
+          rest_seconds:
+            min: 90
+            max: 90
+          laterality: bilateral
+          loading:
+            type: assisted
+            method: band
+          intensity:
+            intent: technical
+          tracking:
+          - quality
+          - band_label
+          progression:
+            method: reduce_assistance
+            criterion: Reduce assistance when all repetitions are consistently clean.
+    estimated_minutes: 10
+  - id: back_lever
+    name: Skin the cat & back lever
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: skin_the_cat
+        exercise_ref:
+          id: skin_the_cat
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 2
+              max: 3
+          rest_seconds:
+            min: 90
+            max: 90
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: technical
+          tracking:
+          - quality
+          progression:
+            method: range_of_motion
+            criterion: Progress only after controlled pain-free repetitions.
+        notes:
+        - Use low rings and comfortable shoulder extension.
+      - id: tuck_back_lever
+        exercise_ref:
+          id: tuck_back_lever
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: duration_seconds
+            range:
+              min: 6
+              max: 10
+          rest_seconds:
+            min: 90
+            max: 120
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          tracking:
+          - quality
+          - progression_level
+          progression:
+            method: leverage
+            criterion: Progress after 3 × 10–12 s clean holds across two sessions.
+        notes:
+        - Use assistance if necessary; stop before alignment loss.
+    estimated_minutes: 12
+  - id: supporting_strength
+    name: Supporting strength
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: straight_bar_dip
+        exercise_ref:
+          id: straight_bar_dip
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 4
+              max: 6
+          rest_seconds:
+            min: 90
+            max: 120
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            rir:
+              min: 2
+              max: 3
+          tracking:
+          - rir
+        notes:
+        - Use comfortable depth; retain target RIR.
+    estimated_minutes: 7
+  - id: core
+    name: Advanced core
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: hanging_leg_raise
+        exercise_ref:
+          id: hanging_leg_raise
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 8
+              max: 12
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          progression:
+            method: range_of_motion
+            criterion: Increase controlled range and pelvic curl before repetitions.
+      - id: ab_wheel_rollout
+        exercise_ref:
+          id: ab_wheel_rollout
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 8
+              max: 12
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          progression:
+            method: range_of_motion
+            criterion: Increase rollout distance while keeping lumbar control.
+    estimated_minutes: 9
+  - id: machines
+    name: Shoulders & biceps
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: machine_lateral_raise
+        exercise_ref:
+          id: machine_lateral_raise
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 12
+              max: 15
+          rest_seconds:
+            min: 60
+            max: 90
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+      - id: cable_biceps_curl
+        exercise_ref:
+          id: cable_biceps_curl
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 15
+          rest_seconds:
+            min: 60
+            max: 90
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 2
+              max: 3
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+        notes:
+        - Omit if elbow or biceps tendon discomfort follows lever work.
+      - id: cable_external_rotation
+        exercise_ref:
+          id: cable_external_rotation
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 12
+              max: 15
+          rest_seconds:
+            min: 45
+            max: 45
+          laterality: per_side
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            intent: easy
+        notes:
+        - Use light resistance; no need to approach failure.
+    estimated_minutes: 20
+  notes:
+  - 60–65 min (estimate; extend rather than rush rest).
+  - 45 min calisthenics + 15–20 min machines. Skill quality first.
+  - Calisthenics target about 45 minutes before machine work.
+- id: day_b
+  name: Muscle-up power & front lever
+  category: mixed
+  estimated_minutes: 75
+  phases:
+  - id: warmup
+    name: Warm-up
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: scapular_pull_up
+        exercise_ref:
+          id: scapular_pull_up
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 8
+              max: 8
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+      - id: band_shoulder_pass_through
+        exercise_ref:
+          id: band_shoulder_pass_through
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 10
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            intent: easy
+      - id: hollow_hold
+        exercise_ref:
+          id: hollow_hold
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: duration_seconds
+            range:
+              min: 30
+              max: 30
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+      - id: pull_up
+        exercise_ref:
+          id: pull_up
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 4
+              max: 4
+          rest_seconds:
+            min: 30
+            max: 30
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+        notes:
+        - Warm-up only; keep repetitions easy.
+    estimated_minutes: 7
+  - id: muscle_up_power
+    name: Explosive muscle-up training
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: explosive_high_pull_up
+        exercise_ref:
+          id: explosive_high_pull_up
+          revision: 1
+        prescription:
+          sets: 4
+          target:
+            type: repetitions
+            range:
+              min: 2
+              max: 3
+          rest_seconds:
+            min: 120
+            max: 180
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: explosive
+          tracking:
+          - quality
+          - pull_height
+          progression:
+            method: skill_quality
+            criterion: Increase consistent pulling height before repetitions.
+        notes:
+        - Stop when pulling height or speed drops.
+      - id: band_muscle_up
+        exercise_ref:
+          id: band_muscle_up
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 2
+              max: 2
+          rest_seconds:
+            min: 90
+            max: 120
+          laterality: bilateral
+          loading:
+            type: assisted
+            method: band
+          intensity:
+            intent: technical
+          tracking:
+          - quality
+          - band_label
+          progression:
+            method: reduce_assistance
+            criterion: Reduce assistance when all repetitions are consistently clean.
+    estimated_minutes: 18
+  - id: front_lever
+    name: Front lever
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: tuck_front_lever
+        exercise_ref:
+          id: tuck_front_lever
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: duration_seconds
+            range:
+              min: 8
+              max: 12
+          rest_seconds:
+            min: 120
+            max: 120
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          tracking:
+          - quality
+          - progression_level
+          progression:
+            method: leverage
+            criterion: Progress after 3 × 12 s clean holds across two sessions.
+        notes:
+        - Use assistance if necessary; stop before alignment loss.
+      - id: tuck_front_lever_raise
+        exercise_ref:
+          id: tuck_front_lever_raise
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 3
+              max: 5
+          rest_seconds:
+            min: 90
+            max: 90
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          tracking:
+          - quality
+          - progression_level
+        notes:
+        - Use band assistance if required.
+    estimated_minutes: 11
+  - id: core
+    name: Advanced core
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: captains_chair_leg_raise
+        exercise_ref:
+          id: captains_chair_leg_raise
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 15
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          progression:
+            method: range_of_motion
+            criterion: Increase range and control before repetitions.
+      - id: cable_woodchopper
+        exercise_ref:
+          id: cable_woodchopper
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 12
+          rest_seconds:
+            min: 45
+            max: 60
+          laterality: per_side
+          loading:
+            type: external
+            basis: machine_display
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+    estimated_minutes: 9
+  - id: machines
+    name: Chest & shoulders
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: incline_machine_chest_press
+        exercise_ref:
+          id: incline_machine_chest_press
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 8
+              max: 12
+          rest_seconds:
+            min: 120
+            max: 120
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 2
+              max: 3
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+        notes:
+        - Prefer approximately 15–30 degrees when adjustable.
+      - id: pec_deck_fly
+        exercise_ref:
+          id: pec_deck_fly
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 15
+          rest_seconds:
+            min: 90
+            max: 90
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+      - id: cable_lateral_raise
+        exercise_ref:
+          id: cable_lateral_raise
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 12
+              max: 15
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: per_side
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+      - id: reverse_pec_deck
+        exercise_ref:
+          id: reverse_pec_deck
+          revision: 1
+        prescription:
+          sets: 2
+          target:
+            type: repetitions
+            range:
+              min: 12
+              max: 15
+          rest_seconds:
+            min: 60
+            max: 90
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 2
+              max: 3
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+    estimated_minutes: 30
+  notes:
+  - 70–75 min (estimate; extend rather than rush rest).
+  - 45 min calisthenics + 25–30 min machines. Stop power sets at velocity loss.
+  - Calisthenics target about 45 minutes before machine work.
+- id: day_c
+  name: Lower-body strength & hypertrophy
+  category: strength
+  estimated_minutes: 80
+  phases:
+  - id: warmup
+    name: Warm-up
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: stationary_cycling
+        exercise_ref:
+          id: stationary_cycling
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 180
+              max: 180
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            intent: easy
+      - id: bodyweight_squat
+        exercise_ref:
+          id: bodyweight_squat
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 10
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+      - id: dynamic_hip_mobility
+        exercise_ref:
+          id: dynamic_hip_mobility
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 8
+              max: 8
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: per_side
+          loading:
+            type: none
+          intensity:
+            intent: easy
+      - id: bodyweight_hip_hinge
+        exercise_ref:
+          id: bodyweight_hip_hinge
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 10
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+      - id: rdl_ramp
+        exercise_ref:
+          id: romanian_deadlift
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: open
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: bilateral
+          loading:
+            type: external
+            basis: total
+          intensity:
+            intent: easy
+          tracking:
+          - reps
+        notes:
+        - Progressively increase load; choose reps individually. Not working sets.
+      - id: rdl_ramp_extra
+        exercise_ref:
+          id: romanian_deadlift
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: open
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: bilateral
+          loading:
+            type: external
+            basis: total
+          intensity:
+            intent: easy
+          tracking:
+          - reps
+        notes:
+        - Optional fourth warm-up set.
+        optional: true
+    estimated_minutes: 10
+  - id: hinge_strength
+    name: Compound strength — hinge
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: romanian_deadlift
+        exercise_ref:
+          id: romanian_deadlift
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 6
+              max: 8
+          rest_seconds:
+            min: 120
+            max: 180
+          laterality: bilateral
+          loading:
+            type: external
+            basis: total
+          intensity:
+            rir:
+              min: 2
+              max: 3
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+        notes:
+        - 'Conventional deadlift alternative: 3 × 4–6 instead, not in addition. This
+          requires an explicit prescription change.'
+  - id: squat_warmup
+    name: Hack squat warm-up
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: hack_ramp
+        exercise_ref:
+          id: hack_squat
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: open
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            intent: easy
+          tracking:
+          - reps
+        notes:
+        - Progressively increase load; perform immediately before hack squat working
+          sets. Not a working set.
+      - id: hack_ramp_extra
+        exercise_ref:
+          id: hack_squat
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: open
+          rest_seconds:
+            min: 60
+            max: 60
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            intent: easy
+          tracking:
+          - reps
+        notes:
+        - Optional second ramp-up set.
+        optional: true
+  - id: squat_hip_strength
+    name: Compound strength — squat and hip thrust
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: hack_squat
+        exercise_ref:
+          id: hack_squat
+          revision: 1
+        prescription:
+          sets: 4
+          target:
+            type: repetitions
+            range:
+              min: 6
+              max: 10
+          rest_seconds:
+            min: 120
+            max: 180
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+        notes:
+        - Choose one squat variation and retain it for 6–8 weeks. For unilateral emphasis,
+          replace two hack squat sets with two Bulgarian split squat sets per leg;
+          do not add by default.
+        substitutions:
+        - id: leg_press
+          revision: 1
+        - id: smith_machine_squat
+          revision: 1
+        - id: belt_squat
+          revision: 1
+      - id: machine_hip_thrust
+        exercise_ref:
+          id: machine_hip_thrust
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 8
+              max: 12
+          rest_seconds:
+            min: 120
+            max: 120
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+  - id: targeted_hypertrophy
+    name: Targeted hypertrophy
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: seated_leg_curl
+        exercise_ref:
+          id: seated_leg_curl
+          revision: 1
+        prescription:
+          sets: 4
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 15
+          rest_seconds:
+            min: 90
+            max: 90
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+      - id: leg_extension
+        exercise_ref:
+          id: leg_extension
+          revision: 1
+        prescription:
+          sets: 3
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 15
+          rest_seconds:
+            min: 90
+            max: 90
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+      - id: standing_calf_raise
+        exercise_ref:
+          id: standing_calf_raise
+          revision: 1
+        prescription:
+          sets: 4
+          target:
+            type: repetitions
+            range:
+              min: 10
+              max: 15
+          rest_seconds:
+            min: 60
+            max: 90
+          laterality: bilateral
+          loading:
+            type: external
+            basis: machine_display
+          intensity:
+            rir:
+              min: 1
+              max: 2
+          tracking:
+          - rir
+          progression:
+            method: double_progression
+            criterion: Increase load only after all sets reach the top of the range
+              with prescribed RIR and good control.
+        notes:
+        - Control the stretched position; avoid bouncing.
+  notes:
+  - 65–80 min (estimate; extend rather than rush rest).
+  - 21 working sets. Warm-ups excluded from working-set count.
+  - 21 working sets, excluding warm-up and ramp-up entries. Optional accessories remain
+    outside this template.
+- id: cardio_zone_2
+  name: Zone 2 aerobic cardio
+  category: cardio
+  estimated_minutes: 45
+  phases:
+  - id: main
+    name: Continuous aerobic work
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: aerobic_main
+        exercise_ref:
+          id: easy_run
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 2400
+              max: 2700
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            heart_rate_zone: 2
+            talk_test: comfortable_conversation
+            intent: easy
+          tracking:
+          - distance_m
+          - heart_rate_bpm
+          - rpe
+          - notes
+        notes:
+        - Running is the default example; select a listed modality instead, not in
+          addition. Record actual modality.
+        - Use conversational effort; heart-rate zones are individual. For swimming,
+          duration is total session time including short breaks; use effort rather
+          than forcing a running heart-rate zone.
+        substitutions:
+        - id: outdoor_cycling
+          revision: 1
+        - id: stationary_cycling
+          revision: 1
+  notes:
+  - Keep easy to support recovery; shorten if leg-day soreness affects form. Saturday
+    easy intensity is a conservative proposed default.
+- id: cardio_endurance
+  name: Endurance cardio
+  category: cardio
+  estimated_minutes: 60
+  phases:
+  - id: main
+    name: Continuous aerobic work
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: aerobic_main
+        exercise_ref:
+          id: easy_run
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 2700
+              max: 3600
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            heart_rate_zone: 2
+            talk_test: comfortable_conversation
+            intent: easy
+          tracking:
+          - distance_m
+          - heart_rate_bpm
+          - rpe
+          - notes
+        notes:
+        - Running is the default example; select a listed modality instead, not in
+          addition. Record actual modality.
+        - Use conversational effort; heart-rate zones are individual. For swimming,
+          duration is total session time including short breaks; use effort rather
+          than forcing a running heart-rate zone.
+        substitutions:
+        - id: outdoor_cycling
+          revision: 1
+        - id: stationary_cycling
+          revision: 1
+        - id: easy_swimming
+          revision: 1
+  notes:
+  - Keep easy to support recovery; shorten if leg-day soreness affects form. Saturday
+    easy intensity is a conservative proposed default.
+- id: daily_handstand_mobility
+  name: Daily mobility, yoga & handstands
+  category: mobility
+  estimated_minutes: 20
+  phases:
+  - id: prep
+    name: Gentle preparation
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: wrist_prep
+        exercise_ref:
+          id: wrist_mobility
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 120
+              max: 120
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            intent: easy
+      - id: sun_salutation
+        exercise_ref:
+          id: sun_salutation
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 180
+              max: 300
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: easy
+      - id: hip_mobility
+        exercise_ref:
+          id: dynamic_hip_mobility
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 120
+              max: 120
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            intent: easy
+      - id: thoracic_rotation
+        exercise_ref:
+          id: thoracic_rotation
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: repetitions
+            range:
+              min: 6
+              max: 8
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: per_side
+          loading:
+            type: none
+          intensity:
+            intent: easy
+  - id: skill
+    name: Handstand practice
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: handstand
+        exercise_ref:
+          id: wall_handstand
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 240
+              max: 360
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: bodyweight
+          intensity:
+            intent: technical
+          tracking:
+          - attempts
+          - quality
+          - notes
+        notes:
+        - Total practice window, including rests; not a continuous hold. Stop before
+          fatigue; omit if wrists or shoulders need recovery.
+        optional: true
+  - id: recovery
+    name: Optional gentle stretching
+    blocks:
+    - id: main
+      mode: sequence
+      entries:
+      - id: stretching
+        exercise_ref:
+          id: easy_yoga
+          revision: 1
+        prescription:
+          sets: 1
+          target:
+            type: duration_seconds
+            range:
+              min: 120
+              max: 180
+          rest_seconds:
+            min: 0
+            max: 0
+          laterality: bilateral
+          loading:
+            type: none
+          intensity:
+            intent: easy
+        optional: true
+  notes:
+  - Proposed 10–20 minute flexible template; detailed doses were not previously agreed.
+    Daily practice is optional and should not compromise recovery.
+notes:
+- Weeks 1–2 establish technique and working loads, use conservative effort. Weeks
+  3–7 progress only when quality and recovery permit. Week 8 reassess and deload if
+  fatigued; no automatic prescription change.
+- Human flag deferred. Count bouldering and intensive handstands toward upper-body
+  fatigue.
+- Daily mobility timing and cardio modality defaults are proposals; A/B/C working
+  sets and targets migrated from the agreed plan.
+- Machine loads are recorded as displayed; note plate convention and machine model.
+- No fixed target weights were agreed. Select working loads using prescribed RIR.
+references:
+- title: ACSM resistance training position stand
+  url: https://pubmed.ncbi.nlm.nih.gov/41843416/
+- title: Exercise order systematic review
+  url: https://pubmed.ncbi.nlm.nih.gov/32077380/
+- title: Isometric training systematic review
+  url: https://pubmed.ncbi.nlm.nih.gov/30580468/
+- title: Seated versus prone leg curl
+  url: https://pubmed.ncbi.nlm.nih.gov/33009197/
+- title: Squat versus hip thrust
+  url: https://pubmed.ncbi.nlm.nih.gov/37461495/
+- title: Standing versus seated calf raises
+  url: https://pubmed.ncbi.nlm.nih.gov/38156065/
