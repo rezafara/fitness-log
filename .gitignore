@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+_site/
+.pytest_cache/
+.DS_Store
+form-backup*.json
+form-history*.csv
+form-legacy*.json
